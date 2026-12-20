@@ -1,0 +1,135 @@
+<style>
+  /* DISEÑO: subtítulo interno (negrilla suelta del Word), al mismo tamaño que en los temas 7, 8 y 10 */
+  .wg-sub { font-size: 1.25rem; font-weight: 700; }
+  .wg-sub strong { font-weight: inherit; }
+</style>
+      <header class="ova-screen__head" data-reveal>
+        <div class="ova-screen__eyebrow">Tema {{NUM}}</div>
+        <h1 class="ova-screen__title">Conservación genética de semillas</h1>
+      </header>
+
+      <!-- Situación de partida · el cuadro (tabla 1×1) del Word, con sus dos párrafos; rótulo dentro del
+           panel, sin los dos puntos -->
+      <div data-reveal style="margin-bottom:40px; padding:32px; background:linear-gradient(135deg, color-mix(in srgb, var(--c-acento) 10%, var(--bg-surface)) 0%, var(--bg-surface) 60%); border:1px solid color-mix(in srgb, var(--c-acento) 30%, var(--border-c)); border-radius:var(--r-lg); position:relative; overflow:hidden;">
+        <h3 style="font-family:var(--font-mono); font-size:.78rem; letter-spacing:.18em; text-transform:uppercase; color:var(--c-acento); margin:0 0 16px; display:flex; align-items:center; gap:10px;"><iconify-icon icon="mdi:comment-question-outline" style="font-size:1.1rem;"></iconify-icon> Situación de partida</h3>
+        <p style="margin:0; line-height:1.6;">En una vereda del altiplano cundiboyacense, una familia custodió durante cuatro generaciones una variedad única de papa capaz de resistir las heladas tardías. Sin embargo, tras la muerte de la abuela, el conocimiento se desvaneció: nadie recordó el calendario exacto de siembra ni el meticuloso arte de seleccionar los tubérculos semilla.</p>
+        <p style="margin:16px 0 0; line-height:1.6;">Tres temporadas bastaron para que aquella herencia desapareciera por completo de la finca. ¿Qué semillas nativas se han perdido en tu territorio en los últimos años y qué saberes ancestrales se extinguieron con ellas?</p>
+      </div>
+
+      <p data-reveal>La conservación genética suele imaginarse como un simple acto de guardar las mejores semillas en un frasco para futuras siembras; sin embargo, su verdadero alcance es mucho más profundo. Esta práctica constituye una estrategia vital para custodiar nuestro patrimonio biológico y cultural, un legado de sabiduría acumulado durante siglos de coevolución entre los pueblos, los cultivos y los ecosistemas.</p>
+
+      <div class="ova-callout" data-reveal style="margin-top:32px;">
+        <div class="ova-callout__ico"><iconify-icon icon="mdi:head-question-outline"></iconify-icon></div>
+        <div><span class="ova-callout__tag">Sabías que</span><p style="margin:8px 0 0;">Cada semilla nativa es un libro abierto que custodia la memoria genética de la tierra; en sus páginas se ocultan las claves para resistir a suelos difíciles, altitudes extremas, plagas locales y lluvias impredecibles. Esta valiosa diversidad, perfeccionada por milenios de evolución y saberes humanos, constituye un recurso clave para adaptarse a la crisis climática global.</p></div>
+      </div>
+
+      <!-- Figura 6 del diseñador (Imagen 6): donde el Word la incrusta. No trae texto -->
+      <figure class="ova-figura ova-figura--plana" data-reveal>
+        <img src="assets/img/curso/figura-06-semillas-propias.webp" alt="Unas manos sostienen semillas de muchos colores y formas; alrededor, un agricultor selecciona semillas en costales y cuencos, papas de distintas variedades y colores, una huerta con varios cultivos y un policultivo de maíz, plátano y hortalizas." />
+      </figure>
+
+      <!-- El Word dice «como las cientos de clases de papa»: va literal (error de origen reportado) -->
+      <p data-reveal>Conservar las semillas propias es un acto de soberanía alimentaria, un ejercicio de autonomía que permite al agricultor decidir qué, cuándo y cómo sembrar, sin depender de semilla comprada cada ciclo, de insumos costosos ni de licencias de uso. En este gesto sencillo se sostiene la columna vertebral de la seguridad alimentaria: la diversidad intraespecífica, es decir, la existencia de múltiples variedades de un mismo cultivo, como las cientos de clases de papa, y la diversidad interespecífica, que promueve los policultivos y las rotaciones agrícolas.</p>
+
+      <!-- ════ Sección {{NUM}}.1 · tema5-1 ════ -->
+      <section class="ova-seccion" id="tema5-1" data-reveal>
+        <h2 class="ova-seccion__titulo">Conservación, biología y cultura: dimensiones inseparables</h2>
+      </section>
+
+      <p data-reveal>La diversidad biológica y la diversidad cultural son dimensiones profundamente interdependientes. El saber colectivo actúa como una base de datos viva que traduce la información genética en acciones cotidianas, asegurando que las semillas sigan cumpliendo su función vital.</p>
+
+      <!-- Modal (rótulo del Word): botón con el título literal (la línea en negrilla); la ventana lleva el
+           título y su párrafo. Alcance: el título y el párrafo que le sigue, hasta el subtema 5.2 -->
+      <div data-reveal style="text-align:center; margin-top:16px;"><button class="ova-btn ova-btn--outline" data-ova-modal-open="modal-semilla-no-inerte"><iconify-icon icon="mdi:seed-outline"></iconify-icon> Una semilla no es un objeto inerte</button></div>
+      <div class="ova-modal" id="modal-semilla-no-inerte"><div class="ova-modal__dialog">
+        <div class="ova-modal__head"><h3><strong>Una semilla no es un objeto inerte</strong></h3><button class="ova-modal__close" data-ova-modal-close><iconify-icon icon="mdi:close"></iconify-icon></button></div>
+        <div class="ova-modal__body">
+          <p>Es una lengua materna de la tierra, un vínculo entre generaciones que conserva la memoria, la identidad y la autonomía de los pueblos. Por esta razón, los sistemas campesinos de semillas no son simples espacios de producción, sino bibliotecas genéticas vivas y aulas abiertas donde el conocimiento se transmite de las manos a la tierra y de la tierra a la comunidad.</p>
+        </div>
+        <div class="ova-modal__foot"><button class="ova-btn ova-btn--outline" data-ova-modal-close>Cerrar</button></div>
+      </div></div>
+
+      <!-- ════ Sección {{NUM}}.2 · tema5-2 ════ (la cursiva de «ex situ» es del Word) -->
+      <section class="ova-seccion" id="tema5-2" data-reveal>
+        <h2 class="ova-seccion__titulo">Conservación <em>ex situ</em>: los bancos de germoplasma</h2>
+      </section>
+
+      <p data-reveal>Los bancos de germoplasma desempeñan un papel esencial como auténticas cajas fuertes de la diversidad genética del planeta.</p>
+
+      <!-- Figura 7 del diseñador (Imagen 7): donde el Word la incrusta -->
+      <figure class="ova-figura ova-figura--plana" data-reveal>
+        <img src="assets/img/curso/figura-07-banco-de-germoplasma.webp" alt="Recolección y resguardo: se recolectan y resguardan semillas, tejidos y material vegetativo de distintas especies. Documentación: se registra, clasifica y conserva la información de cada muestra para su seguimiento y uso futuro. Condiciones controladas: se mantienen bajo condiciones controladas de temperatura, humedad y luz para preservar su calidad y viabilidad. Viabilidad a largo plazo: se garantiza la conservación de las semillas, tejidos y material vegetativo durante décadas o incluso siglos. Una técnica de laboratorio clasifica semillas en una cava a -18 °C, con estantes de frascos rotulados." />
+      </figure>
+
+      <!-- En este párrafo el Word no pone cursiva en «ex situ» ni en «in situ»: va tal cual -->
+      <p data-reveal>En Colombia esta labor está liderada por AGROSAVIA, a través del Banco de Germoplasma de la Agrobiodiversidad, un sistema integrado que conserva y gestiona recursos animales, microbianos y vegetales de manera coordinada. El componente vegetal se preserva tanto ex situ, mediante almacenamiento en cavas especializadas, como in situ, a través de siembras periódicas en campo que permiten mantener la vitalidad genética de las especies y facilitan cruces y polinizaciones naturales que originan nuevas variedades con mayores niveles de resistencia y adaptación.</p>
+
+      <div class="ova-callout" data-reveal style="margin-top:32px;">
+        <div class="ova-callout__ico"><iconify-icon icon="mdi:head-question-outline"></iconify-icon></div>
+        <div><span class="ova-callout__tag">Dato curioso</span><p style="margin:8px 0 0;">Con más de 30.000 accesiones únicas de cultivos y parientes silvestres, el Banco de Germoplasma Vegetal de Colombia se consolida como una reserva estratégica de valor incalculable. Este patrimonio genético es fundamental para impulsar la investigación científica, el fitomejoramiento de vanguardia y la restauración de agroecosistemas afectados por el cambio climático, desastres naturales o conflictos socioambientales.</p></div>
+      </div>
+
+      <!-- ════ Sección {{NUM}}.3 · tema5-3 ════ (la cursiva de «in situ» es del Word) -->
+      <section class="ova-seccion" id="tema5-3" data-reveal>
+        <h2 class="ova-seccion__titulo">Conservación <em>in situ</em>: la diversidad que sigue evolucionando</h2>
+      </section>
+
+      <p data-reveal>La conservación <em>in situ</em> ocurre en las fincas, las huertas, las comunidades y los mercados locales: allí la diversidad cobra vida y sigue su curso evolutivo. Las semillas no son meramente preservadas, son seleccionadas activamente en condiciones reales de producción en cada temporada.</p>
+
+      <!-- Figura 8 del diseñador (Imagen 8): donde el Word la incrusta -->
+      <figure class="ova-figura ova-figura--plana" data-reveal>
+        <img src="assets/img/curso/figura-08-seleccion-de-plantas-madre.webp" alt="Las familias agricultoras eligen como plantas madre a aquellos ejemplares que demostraron más vigor, mejor sanidad, mayor tolerancia a una sequía o un sabor superior. Este proceso de selección continua permite que las variedades evolucionen y se adapten dinámicamente a las condiciones específicas del territorio. Más vigor. Mejor sanidad. Tolerancia a la sequía. Sabor superior. Una agricultora y un agricultor revisan una planta de tomate en una parcela de montaña." />
+      </figure>
+
+      <p data-reveal>Lo que hoy es una variedad tolerante a la sequía, en cinco años podría estar desarrollando resistencia a una nueva plaga. Este dinamismo es imposible de replicar en un banco de germoplasma, porque la conservación in situ mantiene no solo los genes, sino toda la funcionalidad ecológica del sistema: los policultivos, las coberturas vivas y los refugios para fauna benéfica.</p>
+
+      <!-- Título en negrilla del Word antes del rótulo «Comparativo»: encabeza la pieza -->
+      <h3 class="wg-sub" data-reveal style="margin:32px 0 16px;"><strong>Fortalezas y límites de cada estrategia</strong></h3>
+
+      <!-- El DI: "Comparativo" · tabla 2×2: cabeceras (sin negrilla en el Word; el peso lo pinta la pieza)
+           y un párrafo por columna. La cursiva de «ex situ» e «in situ» es del Word -->
+      <div class="ova-vs" data-reveal style="margin-top:16px; margin-bottom:16px;">
+        <div class="ova-vs__card">
+          <h3>Conservación <em>ex situ</em></h3>
+          <p>La conservación <em>ex situ</em> actúa como una salvaguarda crítica frente a pérdidas catastróficas derivadas de conflictos armados, desastres naturales o el colapso de los sistemas locales. Además de preservar la biodiversidad, constituye un pilar fundamental para la investigación científica y la innovación agrícola. No obstante, este enfoque presenta limitaciones estructurales: al ser almacenadas en cámaras frías, las semillas entran en una pausa evolutiva que detiene su proceso de adaptación natural al entorno.</p>
+        </div>
+        <div class="ova-vs__divider">VS</div>
+        <div class="ova-vs__card ova-vs__card--alt">
+          <h3>Conservación <em>in situ</em></h3>
+          <p>La conservación <em>in situ</em> fomenta la evolución continua de las variedades agrícolas en sus entornos reales, preservando además el conocimiento cultural vinculado al manejo tradicional de cada semilla. Sin embargo, su principal limitación es la vulnerabilidad ante pérdidas causadas por eventos locales, la migración o el desinterés generacional. Por esta razón, la sostenibilidad de este enfoque a largo plazo depende estrictamente de una sólida organización comunitaria.</p>
+        </div>
+      </div>
+
+      <div class="ova-callout ova-callout--success" data-reveal style="margin-top:32px;">
+        <div class="ova-callout__ico"><iconify-icon icon="mdi:check-circle-outline"></iconify-icon></div>
+        <div><span class="ova-callout__tag">Buena práctica</span><p style="margin:8px 0 0;">Estrategia integral de conservación: la aproximación moderna más eficaz es la complementaria, la cual combina la seguridad de los bancos de germoplasma (<em>ex situ</em>) con la evolución continua y el valor cultural del cultivo en campo (<em>in situ</em>). Esto se logra alternando periódicamente el uso de semillas sembradas y guardadas (AGROSAVIA, s. f.).</p></div>
+      </div>
+
+      <!-- ════ Sección {{NUM}}.4 · tema5-4 ════ -->
+      <section class="ova-seccion" id="tema5-4" data-reveal>
+        <h2 class="ova-seccion__titulo">La soberanía alimentaria como piedra angular</h2>
+      </section>
+
+      <!-- Figura 9 del diseñador (Imagen 9): el subtema abre directo con la figura, como en el Word;
+           el párrafo siguiente («este poder») se apoya en ella -->
+      <figure class="ova-figura ova-figura--plana" data-reveal>
+        <img src="assets/img/curso/figura-09-soberania-in-situ.webp" alt="Cuando las comunidades agrícolas conservan sus semillas in situ, ejercen la soberanía alimentaria en su expresión más pura. Al tomar el control de sus sistemas alimentarios, definen dietas basadas en la diversidad local y deciden sobre su propio material de siembra. Esto reduce drásticamente la dependencia de terceros y de costosos insumos externos. Agricultoras y agricultores desgranan y clasifican semillas de fríjol y maíz de colores en medio del cultivo, y las guardan en frascos." />
+      </figure>
+
+      <p data-reveal>En Colombia, este poder se materializa en la asociatividad de redes campesinas e indígenas que han impulsado cientos de ferias de intercambio y bancos comunitarios de semillas. Estas iniciativas, lideradas en gran medida por mujeres, van más allá de la circulación de variedades: son espacios de aprendizaje colectivo y resistencia cultural que reactivan mercados locales y diversifican ingresos, priorizando la calidad y la identidad por encima del volumen y la homogeneización.</p>
+
+      <!-- Modal (rótulo del Word): botón con el título literal (la línea en negrilla); la ventana lleva el
+           título y su párrafo. Alcance: hasta el rótulo «Importante», que va en la página -->
+      <div data-reveal style="text-align:center; margin-top:16px;"><button class="ova-btn ova-btn--outline" data-ova-modal-open="modal-altiplano-y-maices"><iconify-icon icon="mdi:map-marker-outline"></iconify-icon> El altiplano cundiboyacense y los maíces del suroccidente</button></div>
+      <div class="ova-modal" id="modal-altiplano-y-maices"><div class="ova-modal__dialog">
+        <div class="ova-modal__head"><h3><strong>El altiplano cundiboyacense y los maíces del suroccidente</strong></h3><button class="ova-modal__close" data-ova-modal-close><iconify-icon icon="mdi:close"></iconify-icon></button></div>
+        <div class="ova-modal__body">
+          <p>La papa, originaria del altiplano andino peruano-boliviano, encontró en el altiplano cundiboyacense un segundo hogar donde se diversificó gracias a la selección campesina durante siglos: precocidad para evitar heladas tardías, texturas particulares para diferentes preparaciones, colores vibrantes y tolerancia a condiciones climáticas específicas. Así surgieron las papas criollas, moradas y verrugosas. En Cauca y Nariño, los maíces morados, rojos, pintos y blancos constituyen un arcoíris genético que cuenta historias de intercambio interandino: algunas variedades son ideales para arepas, otras para envueltos, otras para chicha tradicional, y cada una posee ciclos cortos adaptados a laderas pronunciadas, tallos fuertes para resistir vientos y tolerancias diferenciales a plagas locales.</p>
+        </div>
+        <div class="ova-modal__foot"><button class="ova-btn ova-btn--outline" data-ova-modal-close>Cerrar</button></div>
+      </div></div>
+
+      <div class="ova-callout" data-reveal style="margin-top:32px;">
+        <div class="ova-callout__ico"><iconify-icon icon="mdi:information-outline"></iconify-icon></div>
+        <div><span class="ova-callout__tag">Importante</span><p style="margin:8px 0 0;">Preservar la diversidad genética es proteger nuestro futuro colectivo. Es reconocer que la seguridad alimentaria no depende solo de la innovación científica, sino también de los saberes ancestrales que custodian las comunidades rurales.</p></div>
+      </div>

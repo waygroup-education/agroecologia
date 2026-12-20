@@ -1,0 +1,219 @@
+      <header class="ova-screen__head" data-reveal>
+        <div class="ova-screen__eyebrow">Tema {{NUM}}</div>
+        <h1 class="ova-screen__title">Salud, conservación y mecanización de bajo impacto del suelo</h1>
+      </header>
+
+      <!-- Apertura del tema (antes de 12.1): la pregunta y el párrafo del Word, sin rótulo.
+           DISEÑO: la pregunta va como entrada, un punto más grande; sin negrilla (el Word no la trae) -->
+      <p data-reveal style="font-size:1.2rem; line-height:1.5; color:var(--text-head);">¿Conoces la visión agroecológica de devolverle la vida al suelo?</p>
+      <p data-reveal>La agroecología propone un cambio de paradigma: dejar de ver el suelo como un simple contenedor de insumos químicos para entenderlo como un ecosistema vivo que se puede restaurar y conservar mediante prácticas sostenibles. Entre las estrategias más efectivas se destacan:</p>
+
+      <!-- El DI: "Acordeón" (dos ítems; manda el rótulo). «Mucuna pruriens» va en cursiva en el Word -->
+      <div class="ova-acordeon" data-reveal style="margin-top:16px;">
+        <div class="ova-acordeon__item is-open">
+          <button class="ova-acordeon__head"><span><span class="num">01</span> <strong>Abonos verdes</strong></span><iconify-icon class="ova-acordeon__chev" icon="mdi:chevron-down"></iconify-icon></button>
+          <div class="ova-acordeon__body"><div class="ova-acordeon__body-inner">Siembra de leguminosas como el frijol terciopelo (<em>Mucuna pruriens</em>) o la canavalia, las cuales fijan nitrógeno atmosférico de forma natural y aumentan el contenido de materia orgánica (Gliessman, 2015).</div></div>
+        </div>
+        <div class="ova-acordeon__item">
+          <button class="ova-acordeon__head"><span><span class="num">02</span> <strong>Integración ganadera y pecuaria</strong></span><iconify-icon class="ova-acordeon__chev" icon="mdi:chevron-down"></iconify-icon></button>
+          <div class="ova-acordeon__body"><div class="ova-acordeon__body-inner">El uso responsable de gallinaza o estiércol bovino compostados aporta nutrientes clave y estimula la actividad de la microbiología benéfica del suelo.</div></div>
+        </div>
+      </div>
+
+      <p data-reveal style="margin-top:32px;">La experiencia en campo respalda la sabiduría de los agricultores, quienes sintetizan generaciones de aprendizaje en una máxima popular:</p>
+
+      <!-- Figura 17 del diseñador (Imagen 17): donde el Word la incrusta. El dicho campesino vive dentro
+           de la figura: no se reescribe como cita -->
+      <figure class="ova-figura ova-figura--plana" data-reveal>
+        <img src="assets/img/curso/figura-17-dicho-campesino.webp" alt="Dicho campesino: «El mejor banco es el suelo; todo lo que uno le invierte, él se lo devuelve en comida». Una mano enguantada abona la tierra de un cultivo y, al otro lado, una canasta con la cosecha." />
+      </figure>
+
+      <p data-reveal>Esta filosofía popular se relaciona con el principio agroecológico de la reciprocidad ecológica, un principio clave para mantener el equilibrio y la resiliencia de los sistemas ambientales.</p>
+
+      <!-- ════ Sección {{NUM}}.1 · tema12-1 ════ -->
+      <section class="ova-seccion" id="tema12-1" data-reveal>
+        <h2 class="ova-seccion__titulo">La salud del suelo como concepto integral</h2>
+      </section>
+
+      <p data-reveal>La salud del suelo va más allá de la simple disponibilidad de nutrientes; es un estado integral que fusiona su estructura física, su equilibrio químico y su diversidad biológica. En la agricultura campesina, esta complejidad se traduce en saberes prácticos y cotidianos: un suelo sano es aquel que huele a tierra mojada, produce con generosidad sin exigir insumos externos, no se agrieta ni se encharca, mantiene sus colores vivos y demuestra una firme estabilidad físico-química.</p>
+
+      <!-- El DI: "Recuerda" -->
+      <div class="ova-callout" data-reveal style="margin-top:32px;">
+        <div class="ova-callout__ico"><iconify-icon icon="mdi:bookmark-check-outline"></iconify-icon></div>
+        <div><span class="ova-callout__tag">Recuerda</span><p style="margin:8px 0 0;">El suelo dista de ser un recurso inerte; constituye un ecosistema dinámico y vivo que respira, se nutre, autorregula su temperatura y responde activamente a las fluctuaciones ambientales. La complejidad de este hábitat es tal que un solo gramo de tierra fértil puede albergar hasta 10 000 millones de microorganismos, incluyendo bacterias, hongos, actinomicetos y protozoos (FAO, 2020).</p></div>
+      </div>
+
+      <p data-reveal style="margin-top:32px;">Estos organismos cumplen funciones esenciales:</p>
+
+      <!-- Figura 18 del diseñador (Imagen 18): donde el Word la incrusta -->
+      <figure class="ova-figura ova-figura--plana" data-reveal>
+        <img src="assets/img/curso/figura-18-funciones-de-los-organismos.webp" alt="Descomponen la materia orgánica, liberando los nutrientes que las plantas pueden absorber. Fijan el nitrógeno atmosférico, como lo hacen las bacterias Rhizobium en las raíces de las leguminosas. Protegen contra enfermedades, al competir con los patógenos por espacio y alimento. Forman agregados que mejoran la estructura del suelo y su capacidad de retener agua. Cuatro cortes del suelo con los microorganismos junto a las raíces." />
+      </figure>
+
+      <!-- ════ Sección {{NUM}}.2 · tema12-2 ════ -->
+      <section class="ova-seccion" id="tema12-2" data-reveal>
+        <h2 class="ova-seccion__titulo">Problemas comunes de salud del suelo en Colombia</h2>
+      </section>
+
+      <!-- Figura 19 del diseñador (Imagen 19): es el único contenido del subtema en el Word (sin texto).
+           El alt carga la tabla completa, fila por fila -->
+      <figure class="ova-figura ova-figura--plana" data-reveal>
+        <img src="assets/img/curso/figura-19-problemas-de-salud-del-suelo.webp" alt="Tabla de tres columnas: problema, regiones donde se manifiesta con mayor fuerza y efecto sobre la producción. Compactación: tierras del Caribe usadas para ganadería intensiva; raíces superficiales y menor infiltración de agua. Erosión: zonas de ladera como Cauca y Nariño, donde las lluvias arrastran la capa fértil; según el IDEAM (2015), el 40 % del territorio continental presenta algún grado de erosión. Salinización: regiones costeras donde el riego con agua de mala calidad acumula sales; reducción de la absorción de agua por las raíces y muerte progresiva del cultivo. Acidificación: Orinoquía y altiplano cundiboyacense, con suelos naturalmente ácidos; baja disponibilidad de nutrientes y posible toxicidad por aluminio." />
+      </figure>
+
+      <!-- ════ Sección {{NUM}}.3 · tema12-3 ════ -->
+      <section class="ova-seccion" id="tema12-3" data-reveal>
+        <h2 class="ova-seccion__titulo">Sistemas de cobertura para la protección del suelo</h2>
+      </section>
+
+      <p data-reveal>Los sistemas de cobertura son una práctica agrícola ancestral utilizada para la protección y conservación del suelo. Su principal objetivo es reducir o evitar la erosión, mantener la humedad del terreno y favorecer la fertilidad natural. Una de sus mayores ventajas es que, al descomponerse, las coberturas liberan los nutrientes contenidos en la biomasa vegetal, enriqueciendo el suelo y beneficiando los cultivos de la unidad productiva.</p>
+
+      <!-- El DI: "Acordeón" · seis ítems -->
+      <div class="ova-acordeon" data-reveal style="margin-top:16px;">
+        <div class="ova-acordeon__item is-open">
+          <button class="ova-acordeon__head"><span><span class="num">01</span> <strong>Cobertura vegetal</strong></span><iconify-icon class="ova-acordeon__chev" icon="mdi:chevron-down"></iconify-icon></button>
+          <div class="ova-acordeon__body"><div class="ova-acordeon__body-inner">Puede ser natural o cultivada. Reduce la erosión causada por el viento y la lluvia, favorece la infiltración del agua y mantiene la estructura del suelo y su fertilidad.</div></div>
+        </div>
+        <div class="ova-acordeon__item">
+          <button class="ova-acordeon__head"><span><span class="num">02</span> <strong>Cultivos de cobertura</strong></span><iconify-icon class="ova-acordeon__chev" icon="mdi:chevron-down"></iconify-icon></button>
+          <div class="ova-acordeon__body"><div class="ova-acordeon__body-inner">Consisten en sembrar plantas entre los cultivos principales, como trébol, alfalfa y veza (leguminosas que fijan nitrógeno) y mostaza o avena (que protegen el suelo y reciclan nutrientes). Previenen la erosión, incrementan el contenido de materia orgánica, mejoran la estructura y la aireación del suelo y fomentan la actividad biológica.</div></div>
+        </div>
+        <div class="ova-acordeon__item">
+          <button class="ova-acordeon__head"><span><span class="num">03</span> <strong>Pastos y forrajes</strong></span><iconify-icon class="ova-acordeon__chev" icon="mdi:chevron-down"></iconify-icon></button>
+          <div class="ova-acordeon__body"><div class="ova-acordeon__body-inner">En los sistemas ganaderos actúan como cobertura natural que protege el suelo de la degradación y a la vez alimenta al ganado. Los pastos perennes, como el kikuyo o el ryegrass, mantienen la cobertura durante todo el año, reduciendo la compactación y mejorando la infiltración.</div></div>
+        </div>
+        <div class="ova-acordeon__item">
+          <button class="ova-acordeon__head"><span><span class="num">04</span> <strong>Cobertura orgánica o mulch</strong></span><iconify-icon class="ova-acordeon__chev" icon="mdi:chevron-down"></iconify-icon></button>
+          <div class="ova-acordeon__body"><div class="ova-acordeon__body-inner">Se realiza con hojas secas, residuos de cosecha, paja o compost. Mantiene la humedad y reduce la evaporación, controla el crecimiento de malezas al bloquear la luz solar, mejora la estructura y la fertilidad por descomposición de la materia orgánica, y aumenta la capacidad de retención de nutrientes y agua.</div></div>
+        </div>
+        <div class="ova-acordeon__item">
+          <button class="ova-acordeon__head"><span><span class="num">05</span> <strong>Cobertura con mallas o telas</strong></span><iconify-icon class="ova-acordeon__chev" icon="mdi:chevron-down"></iconify-icon></button>
+          <div class="ova-acordeon__body"><div class="ova-acordeon__body-inner">El uso de mallas, telas o geotextiles, plásticos o biodegradables, es común en sistemas intensivos y viveros. Protege del viento y la erosión, regula la temperatura del suelo y aísla los cultivos de plagas, permitiendo protección física sin necesidad de pesticidas.</div></div>
+        </div>
+        <div class="ova-acordeon__item">
+          <button class="ova-acordeon__head"><span><span class="num">06</span> <strong>Sistemas de cobertura en terrazas</strong></span><iconify-icon class="ova-acordeon__chev" icon="mdi:chevron-down"></iconify-icon></button>
+          <div class="ova-acordeon__body"><div class="ova-acordeon__body-inner">Técnica ancestral empleada en terrenos inclinados o montañosos donde el riesgo de erosión es elevado. Las estructuras escalonadas reducen la velocidad de escorrentía, previenen la pérdida de suelo fértil y mejoran la infiltración. Se complementan con cultivos de cobertura y barreras vegetales de pastos o arbustos que actúan como filtros naturales frente a la erosión hídrica.</div></div>
+        </div>
+      </div>
+
+      <!-- ════ Sección {{NUM}}.4 · tema12-4 ════ -->
+      <section class="ova-seccion" id="tema12-4" data-reveal>
+        <h2 class="ova-seccion__titulo">Conservación en laderas y agricultura regenerativa</h2>
+      </section>
+
+      <p data-reveal>Colombia, al ser un país montañoso, enfrenta el reto de la erosión en laderas. En estas zonas la conservación del suelo requiere prácticas específicas: siembra en curvas a nivel, barreras vivas, zanjas de infiltración, terrazas, cultivos de cobertura y cultivo en franjas alternadas.</p>
+
+      <!-- El DI: "Modal" · el botón lleva el título literal (primera línea, en negrilla). Alcance: el título
+           y el párrafo que le sigue; la línea en blanco del Word cierra el modal antes de «La noción de…» -->
+      <div data-reveal style="text-align:center; margin-top:16px;"><button class="ova-btn ova-btn--outline" data-ova-modal-open="modal-resguardos-narino"><iconify-icon icon="mdi:map-marker-outline"></iconify-icon> Resguardos indígenas en Nariño</button></div>
+      <div class="ova-modal" id="modal-resguardos-narino"><div class="ova-modal__dialog">
+        <div class="ova-modal__head"><h3><strong>Resguardos indígenas en Nariño</strong></h3><button class="ova-modal__close" data-ova-modal-close><iconify-icon icon="mdi:close"></iconify-icon></button></div>
+        <div class="ova-modal__body">
+          <p>La alternancia de cultivos de papa y quinua con franjas de cebada o avena constituye una estrategia eficaz para mitigar la erosión, porque las franjas frenan la escorrentía y protegen el suelo.</p>
+        </div>
+        <div class="ova-modal__foot"><button class="ova-btn ova-btn--outline" data-ova-modal-close>Cerrar</button></div>
+      </div></div>
+
+      <p data-reveal style="margin-top:32px;">La noción de agricultura regenerativa está ganando terreno: mientras la sostenibilidad busca mantener los recursos, lo regenerativo busca mejorarlos con cada ciclo productivo.</p>
+
+      <!-- El DI: "Acordeón" (dos ítems; manda el rótulo) -->
+      <div class="ova-acordeon" data-reveal style="margin-top:16px;">
+        <div class="ova-acordeon__item is-open">
+          <button class="ova-acordeon__head"><span><span class="num">01</span> <strong>Compostaje en finca</strong></span><iconify-icon class="ova-acordeon__chev" icon="mdi:chevron-down"></iconify-icon></button>
+          <div class="ova-acordeon__body"><div class="ova-acordeon__body-inner">Transforma los residuos en abonos orgánicos que aumentan el carbono del suelo y su capacidad de retención de agua.</div></div>
+        </div>
+        <div class="ova-acordeon__item">
+          <button class="ova-acordeon__head"><span><span class="num">02</span> <strong>Cultivo biointensivo</strong></span><iconify-icon class="ova-acordeon__chev" icon="mdi:chevron-down"></iconify-icon></button>
+          <div class="ova-acordeon__body"><div class="ova-acordeon__body-inner">Mediante camas profundas, alta densidad de siembra y rotación intensiva, aumenta la producción por unidad de área sin degradar el recurso.</div></div>
+        </div>
+      </div>
+
+      <!-- El DI: "Buena práctica" -->
+      <div class="ova-callout ova-callout--success" data-reveal style="margin-top:32px;">
+        <div class="ova-callout__ico"><iconify-icon icon="mdi:check-circle-outline"></iconify-icon></div>
+        <div><span class="ova-callout__tag">Buena práctica</span><p style="margin:8px 0 0;">En regiones como el Valle del Cauca, la agricultura regenerativa sostenida en el tiempo contribuye a incrementar la materia orgánica del suelo, lo que mejora sus condiciones biológicas y físicas y favorece el desarrollo radicular y la productividad de los cultivos.</p></div>
+      </div>
+
+      <!-- ════ Sección {{NUM}}.5 · tema12-5 ════ -->
+      <section class="ova-seccion" id="tema12-5" data-reveal>
+        <h2 class="ova-seccion__titulo">La relación agua-suelo</h2>
+      </section>
+
+      <p data-reveal>La salud del suelo está íntimamente ligada a su capacidad de retener e infiltrar agua.</p>
+
+      <!-- Figura 20 del diseñador (Imagen 20): donde el Word la incrusta -->
+      <figure class="ova-figura ova-figura--plana" data-reveal>
+        <img src="assets/img/curso/figura-20-relacion-agua-suelo.webp" alt="Un suelo degradado no solo pierde fertilidad: también aumenta el riesgo de inundaciones y sequías. En épocas lluviosas, el agua se infiltra. El suelo la almacena como en una esponja. El agua escurre sobre la superficie y genera escorrentías. Aumenta el riesgo de inundaciones. Y favorece deslaves y deslizamientos. Suelos con buena estructura: como esponjas. Los suelos con buena estructura actúan como esponjas, absorbiendo agua en épocas lluviosas y liberándola en las secas. Época lluviosa. Época seca. Poros que almacenan agua. La libera gradualmente a las plantas. Suelos compactados o erosionados: más riesgos. Los suelos compactados o erosionados generan escorrentías que alimentan deslaves y deslizamientos, muy comunes en la zona andina. Escorrentías en laderas. Deslaves. Deslizamientos de tierra. Cortes de un suelo sano que absorbe la lluvia y de una ladera erosionada por donde el agua corre." />
+      </figure>
+
+      <p data-reveal>La conservación del agua en el suelo se logra con coberturas vivas, acolchados, zanjas de infiltración, canales por curvas de nivel, captación de aguas lluvias y restauración de microcuencas. En varias regiones del país, comunidades campesinas han creado la figura de los guardianes de agua: personas encargadas de monitorear las fuentes hídricas y coordinar la reforestación de nacederos, lo que demuestra que la conservación del suelo y la del agua no pueden separarse.</p>
+
+      <!-- ════ Sección {{NUM}}.6 · tema12-6 ════ -->
+      <section class="ova-seccion" id="tema12-6" data-reveal>
+        <h2 class="ova-seccion__titulo">Dimensión cultural de la conservación</h2>
+      </section>
+
+      <p data-reveal>Conservar el suelo también significa conservar la cultura. En muchos pueblos indígenas de Colombia, como los Nasa del Cauca o los Arhuacos de la Sierra Nevada, existe la práctica del pagamento a la tierra, una ceremonia donde se reconoce al suelo como ser vivo. Estas prácticas cumplen también una función educativa y cultural: recuerdan a las comunidades que no se puede explotar la tierra sin devolverle algo a cambio (Toledo &amp; Barrera-Bassols, 2008).</p>
+
+      <!-- El DI: "Dato curioso" -->
+      <div class="ova-callout" data-reveal style="margin-top:32px;">
+        <div class="ova-callout__ico"><iconify-icon icon="mdi:head-question-outline"></iconify-icon></div>
+        <div><span class="ova-callout__tag">Dato curioso</span><p style="margin:8px 0 0;">Para el pueblo arhuaco, el suelo es el vientre sagrado de la Madre Tierra, el origen primordial de la vida. Para los campesinos de Cundinamarca, la tierra fértil es garantía de seguridad alimentaria y el pilar de su arraigo territorial. Mientras tanto, para las comunidades afrocolombianas del Chocó, los suelos de ciénaga representan una fuente inagotable de vida y tradición agrícola. Estas diversas cosmovisiones entrelazan una profunda memoria biocultural, donde el suelo late como un archivo vivo de saberes, semillas y prácticas ancestrales custodiadas de generación en generación.</p></div>
+      </div>
+
+      <!-- ════ Sección {{NUM}}.7 · tema12-7 ════ -->
+      <section class="ova-seccion" id="tema12-7" data-reveal>
+        <h2 class="ova-seccion__titulo">Impacto ambiental de la agricultura sobre el suelo y el agua</h2>
+      </section>
+
+      <p data-reveal>La agricultura es a la vez fuente de vida y causa de deterioro ambiental. En el último siglo, el modelo industrial basado en monocultivos, fertilizantes sintéticos y agroquímicos ha incrementado los rendimientos a corto plazo, pero con un costo ecológico significativo. El uso intensivo de plaguicidas en monocultivos puede reducir la actividad biológica del suelo y afectar la salud de los agricultores.</p>
+
+      <!-- El DI: "Comparativo" · tabla 2×2 (cabeceras sin negrilla en el Word; cada celda es un solo
+           párrafo y va entero, sin partirlo en lista) -->
+      <div class="ova-vs" data-reveal style="margin-top:16px; margin-bottom:16px;">
+        <div class="ova-vs__card">
+          <h3>Impacto sobre el suelo</h3>
+          <p>Erosión por pérdida de cobertura y labranza excesiva. Compactación por tránsito de maquinaria y pisoteo animal. Pérdida de materia orgánica y de actividad biológica. Salinización por riego inadecuado. Acidificación por uso continuo de fertilizantes de síntesis. Contaminación por residuos de plaguicidas persistentes.</p>
+        </div>
+        <div class="ova-vs__divider">VS</div>
+        <div class="ova-vs__card ova-vs__card--alt">
+          <h3>Impacto sobre el agua</h3>
+          <p>Contaminación de fuentes por lixiviación de nitratos y residuos de plaguicidas. Eutrofización de lagunas y humedales por exceso de nutrientes. Sedimentación de cauces por arrastre de suelo erosionado. Reducción de la disponibilidad hídrica por captaciones no reguladas y por pérdida de la capacidad de infiltración de las microcuencas.</p>
+        </div>
+      </div>
+
+      <!-- El DI: "Ten en cuenta" -->
+      <div class="ova-callout" data-reveal style="margin-top:32px;">
+        <div class="ova-callout__ico"><iconify-icon icon="mdi:lightbulb-on"></iconify-icon></div>
+        <div><span class="ova-callout__tag">Ten en cuenta</span><p style="margin:8px 0 0;">Estas problemáticas pueden mitigarse mediante las acciones preventivas, el control de vertimientos y el saneamiento básico regulados por la legislación colombiana. En ese sentido, uno de los principales desafíos es el cumplimiento efectivo de la normatividad existente y el compromiso de cada productor con la sostenibilidad de su entorno.</p></div>
+      </div>
+
+      <!-- ════ Sección {{NUM}}.8 · tema12-8 ════ -->
+      <section class="ova-seccion" id="tema12-8" data-reveal>
+        <h2 class="ova-seccion__titulo">Mecanización de bajo impacto</h2>
+      </section>
+
+      <p data-reveal>Las labores del sector agropecuario pueden ser extenuantes, más aún cuando la mano de obra es escasa. Allí se abre la oportunidad de mecanizar parte del proceso productivo, para incrementar la producción y hacer el trabajo más eficiente y menos fatigante para el productor campesino.</p>
+      <p data-reveal>Sin embargo, en algunos sistemas intensivos el uso frecuente de maquinaria genera degradación estructural del suelo por las fuertes presiones ejercidas, al igual que el pisoteo continuo de los animales, en especial en la producción bovina, conllevando compactación. Para seleccionar la maquinaria es importante conocer bien la topografía del terreno, el tipo de cultivo y verificar si realmente se requiere.</p>
+
+      <!-- El DI: "Acordeón" · tres ítems -->
+      <div class="ova-acordeon" data-reveal style="margin-top:16px;">
+        <div class="ova-acordeon__item is-open">
+          <button class="ova-acordeon__head"><span><span class="num">01</span> <strong>Motoazada</strong></span><iconify-icon class="ova-acordeon__chev" icon="mdi:chevron-down"></iconify-icon></button>
+          <div class="ova-acordeon__body"><div class="ova-acordeon__body-inner">Máquina utilizada en el trabajo agrícola para eliminar la maleza, descompactar y airear el suelo. Es apropiada para pequeñas superficies, camas de cultivo y huertas, donde el ingreso de tractor no es viable ni conveniente.</div></div>
+        </div>
+        <div class="ova-acordeon__item">
+          <button class="ova-acordeon__head"><span><span class="num">02</span> <strong>Subsolador tipo topo</strong></span><iconify-icon class="ova-acordeon__chev" icon="mdi:chevron-down"></iconify-icon></button>
+          <div class="ova-acordeon__body"><div class="ova-acordeon__body-inner">Rompe las capas compactadas en profundidad sin invertir el perfil del suelo, mejorando la infiltración y el desarrollo radicular. Tiene alta demanda de tracción: trabajando a menos de 50 cm de profundidad puede operar con varias púas a la vez, y existen equipos que alcanzan un metro de profundidad, con mayor exigencia de potencia. Sus partes principales son el bastidor, que aloja las púas y soporta los esfuerzos; los brazos o púas, unidades de labor que atacan directamente el suelo, disponibles en versiones rectas casi verticales, inclinadas hacia delante o con perfil parabólico; y las botas o puntas, situadas al extremo del brazo, cuya misión es romper el terreno y facilitar el trabajo con menor resistencia.</div></div>
+        </div>
+        <div class="ova-acordeon__item">
+          <button class="ova-acordeon__head"><span><span class="num">03</span> <strong>Hoyadora o ahoyador</strong></span><iconify-icon class="ova-acordeon__chev" icon="mdi:chevron-down"></iconify-icon></button>
+          <div class="ova-acordeon__body"><div class="ova-acordeon__body-inner">Se usa para la realización de huecos destinados a la siembra de árboles, reduciendo el esfuerzo físico y estandarizando la profundidad y el diámetro del hoyo en plantaciones forestales y frutales.</div></div>
+        </div>
+      </div>
+
+      <!-- El DI: "Buena práctica" -->
+      <div class="ova-callout ova-callout--success" data-reveal style="margin-top:32px;">
+        <div class="ova-callout__ico"><iconify-icon icon="mdi:check-circle-outline"></iconify-icon></div>
+        <div><span class="ova-callout__tag">Buena práctica</span><p style="margin:8px 0 0;">El principio de la mecanización de bajo impacto se basa en cuatro pilares fundamentales: intervenir el suelo al mínimo, trabajar exclusivamente bajo condiciones óptimas de humedad, evitando terrenos saturados o secos, emplear maquinaria con el menor peso efectivo posible y complementar siempre la labor con coberturas vegetales que restituyan la materia orgánica perdida.</p></div>
+      </div>

@@ -1,0 +1,117 @@
+<style>
+  /* DISEÑO: subtítulo interno (negrilla suelta del Word), al mismo tamaño que en los temas 7, 8 y 10 */
+  .wg-sub { font-size: 1.25rem; font-weight: 700; }
+  .wg-sub strong { font-weight: inherit; }
+  /* DISEÑO (como en motocicletas/tema1): en teléfono la Tabla 4 no cabe con el relleno del motor;
+     menos relleno y la primera columna con guion visual. El texto no cambia */
+  @media (max-width: 600px){
+    /* DISEÑO (revisión del diagramador 2026-12-20): relleno corto y guion en todas las celdas, para que la tabla quepa a 390 px */
+    .ova-tabla th, .ova-tabla td{ padding:12px 10px; hyphens:auto; }
+  }
+</style>
+      <header class="ova-screen__head" data-reveal>
+        <div class="ova-screen__eyebrow">Tema {{NUM}}</div>
+        <h1 class="ova-screen__title">Semillas nativas frente a semillas industriales y transgénicas</h1>
+      </header>
+
+      <!-- El tema no trae «Situación de partida» en el Word: abre con su párrafo y la Tabla 4 -->
+      <p data-reveal>Las semillas nativas son mucho más que un insumo agrícola: son tesoros vivos que encapsulan siglos de coevolución entre las comunidades y sus territorios. Su valor de fondo es la adaptabilidad local. A diferencia de las variedades uniformes desarrolladas para condiciones ideales, las semillas nativas incorporan en su código genético una resiliencia ajustada a las condiciones específicas de su microclima: tolerancia a sequías intermitentes, capacidad de sobrevivir encharcamientos esporádicos, resistencia natural a plagas locales e incluso estrategias para prosperar en suelos de baja fertilidad.</p>
+
+      <!-- Tabla 4 del Word: rótulo en negrilla y título literal. El Word no trae fuente debajo ni negrilla
+           en las celdas -->
+      <p data-reveal style="margin-top:32px; margin-bottom:12px;"><strong>Tabla 4</strong><br><em>Semillas nativas frente a variedades mejoradas e híbridas</em></p>
+      <div class="ova-tabla" data-reveal style="margin-top:0; overflow-x:auto;"><table><thead><tr><th>Aspecto</th><th>Semillas criollas o nativas</th><th>Variedades mejoradas e híbridas</th></tr></thead><tbody>
+        <tr><td>Propiedad</td><td>Bien común del agricultor y su comunidad.</td><td>Muchas están protegidas por derechos de obtentor o pertenecen a empresas privadas.</td></tr>
+        <tr><td>Adaptación</td><td>Alta: se ajustan al clima, al suelo y a las prácticas locales.</td><td>Variable: suelen requerir buen manejo, fertilización y control sanitario para expresar su potencial.</td></tr>
+        <tr><td>Costo</td><td>Bajo: se guardan y se intercambian libremente.</td><td>Mayor costo inicial; las híbridas deben comprarse cada ciclo.</td></tr>
+        <tr><td>Biodiversidad</td><td>La promueven: fomentan múltiples variedades en la misma región.</td><td>Pueden reducirla si reemplazan a las variedades locales y se siembran en monocultivo.</td></tr>
+        <tr><td>Resiliencia climática</td><td>Alta: resisten cambios y plagas propios de cada territorio.</td><td>Variable: algunas incorporan resistencia a plagas o enfermedades, pero dependen más de insumos externos.</td></tr>
+        <tr><td>Cultura</td><td>Conservan prácticas, rituales y conocimientos ancestrales.</td><td>No se asocian a las prácticas de selección y guarda de semilla propias de la comunidad.</td></tr>
+        <tr><td>Rendimiento potencial</td><td>Menor rendimiento potencial y mayor heterogeneidad (plantas y frutos desiguales).</td><td>Alto rendimiento potencial, uniformidad y semilla certificada con sanidad controlada.</td></tr>
+        <tr><td>Transgénicos (regulación)</td><td>No aplica.</td><td>Su uso está regulado en Colombia: requiere autorización del ICA (Ley 740 de 2002 y Decreto 4525 de 2005); en el país se limita prácticamente a maíz y algodón.</td></tr>
+      </tbody></table></div>
+
+      <!-- ════ Sección {{NUM}}.1 · tema6-1 ════ -->
+      <section class="ova-seccion" id="tema6-1" data-reveal>
+        <h2 class="ova-seccion__titulo">Los tres valores de la semilla nativa</h2>
+      </section>
+
+      <!-- El DI: "Acordeón" · tres ítems: título en negrilla del Word y su párrafo. El subtema abre directo
+           con el acordeón (el Word no trae frase que lo anuncie) -->
+      <div class="ova-acordeon" data-reveal>
+        <div class="ova-acordeon__item is-open">
+          <button class="ova-acordeon__head"><span><span class="num">01</span> <strong>Inteligencia ecológica y optimización de recursos</strong></span><iconify-icon class="ova-acordeon__chev" icon="mdi:chevron-down"></iconify-icon></button>
+          <div class="ova-acordeon__body"><div class="ova-acordeon__body-inner">A diferencia de los cultivos industriales, que dependen de riego suplementario, fertilizantes y pesticidas, las variedades nativas prosperan con los recursos locales disponibles. Al integrarse naturalmente en policultivos tradicionales, las especies se protegen y nutren mutuamente. Esta sinergia no solo minimiza el riesgo de pérdida total, sino que estabiliza los rendimientos a largo plazo con un impacto ambiental mínimo.</div></div>
+        </div>
+        <div class="ova-acordeon__item">
+          <button class="ova-acordeon__head"><span><span class="num">02</span> <strong>Calidad sensorial y valor nutricional</strong></span><iconify-icon class="ova-acordeon__chev" icon="mdi:chevron-down"></iconify-icon></button>
+          <div class="ova-acordeon__body"><div class="ova-acordeon__body-inner">La homogeneización global del sistema alimentario ha sacrificado una diversidad asombrosa de sabores, texturas y nutrientes. Las variedades locales, seleccionadas pacientemente durante generaciones por sus virtudes culinarias, ofrecen perfiles organolépticos complejos y una riqueza nutricional que en muchos casos es mayor, como la alta concentración de carotenoides y antocianinas en los maíces pigmentados. Estas cualidades son parte esencial de las gastronomías tradicionales.</div></div>
+        </div>
+        <div class="ova-acordeon__item">
+          <button class="ova-acordeon__head"><span><span class="num">03</span> <strong>Autonomía económica y baja dependencia externa</strong></span><iconify-icon class="ova-acordeon__chev" icon="mdi:chevron-down"></iconify-icon></button>
+          <div class="ova-acordeon__body"><div class="ova-acordeon__body-inner">Al poder reproducirse y resguardarse ciclo tras ciclo, las semillas nativas liberan a los agricultores de la obligación de adquirir insumos comerciales cada temporada. Esta soberanía se traduce en una mayor resiliencia financiera y menor vulnerabilidad frente a la volatilidad de los precios del mercado. De este modo, los productores pueden reinvertir sus recursos en optimizar sus propios sistemas agrícolas, en lugar de financiar paquetes tecnológicos externos.</div></div>
+        </div>
+      </div>
+
+      <!-- ════ Sección {{NUM}}.2 · tema6-2 ════ -->
+      <section class="ova-seccion" id="tema6-2" data-reveal>
+        <h2 class="ova-seccion__titulo">Los organismos genéticamente modificados y el círculo de dependencia</h2>
+      </section>
+
+      <p data-reveal>Los organismos genéticamente modificados (OGM) representan la evolución tecnológica del paradigma de la Revolución Verde. Mediante la ingeniería genética, se introducen secuencias específicas en el genoma vegetal para conferir rasgos particulares, como la tolerancia a herbicidas, que permite su aplicación masiva sin dañar el cultivo, o la resistencia a insectos, logrando que la propia planta sintetice su toxina insecticida. Según sus críticos, los transgénicos no rompen con el paquete tecnológico tradicional, sino que lo reconfiguran y, en algunos casos, pueden intensificar la dependencia de insumos.</p>
+
+      <!-- Título en negrilla del Word antes del rótulo «Stepper»: encabeza la pieza -->
+      <h3 class="wg-sub" data-reveal style="margin:32px 0 16px;"><strong>Pasos del ciclo de la dependencia biotecnológica</strong></h3>
+
+      <!-- El DI: "Stepper" · cinco pasos. El número va en el título, dentro de la negrilla, como en el Word
+           («1. Siembra…»); para no numerar dos veces, el círculo lleva un icono por paso (DISEÑO, como en
+           extintores/tema2). Título y descripción son dos párrafos del Word. Sin ova-step__tag -->
+      <div class="ova-stepper" data-reveal style="margin-top:16px;">
+        <div class="ova-step">
+          <div class="ova-step__num"><iconify-icon icon="mdi:seed-outline"></iconify-icon></div>
+          <div class="ova-step__card"><h3><strong>1. Siembra de la semilla transgénica</strong></h3>
+            <p style="margin:10px 0 0;">Se introduce la variedad modificada genéticamente junto con el paquete de insumos químicos obligatorios para su desarrollo.</p></div>
+        </div>
+        <div class="ova-step">
+          <div class="ova-step__num"><iconify-icon icon="mdi:spray"></iconify-icon></div>
+          <div class="ova-step__card"><h3><strong>2. Uso intensivo del herbicida específico</strong></h3>
+            <p style="margin:10px 0 0;">Se aplican agroquímicos de forma reiterada, ciclo tras ciclo, utilizando el mismo principio activo sobre la misma superficie.</p></div>
+        </div>
+        <div class="ova-step">
+          <div class="ova-step__num"><iconify-icon icon="mdi:grass"></iconify-icon></div>
+          <div class="ova-step__card"><h3><strong>3. Selección de malezas resistentes</strong></h3>
+            <p style="margin:10px 0 0;">La presión biológica constante elimina las plantas vulnerables y selecciona las arvenses mutadas, dando origen a las llamadas “supermalezas”.</p></div>
+        </div>
+        <div class="ova-step">
+          <div class="ova-step__num"><iconify-icon icon="mdi:flask-outline"></iconify-icon></div>
+          <div class="ova-step__card"><h3><strong>4. Escalada de dosis y mezclas químicas</strong></h3>
+            <p style="margin:10px 0 0;">Ante la resistencia vegetal, se incrementan las dosis o se apilan herbicidas más agresivos, disparando los costos de producción y el impacto ambiental.</p></div>
+        </div>
+        <div class="ova-step">
+          <div class="ova-step__num"><iconify-icon icon="mdi:bug-outline"></iconify-icon></div>
+          <div class="ova-step__card"><h3><strong>5. Resistencia de plagas y nuevas aplicaciones</strong></h3>
+            <p style="margin:10px 0 0;">En los cultivos insecticidas, la efectividad inicial decae ante la aparición de plagas resistentes, lo que obliga a reintroducir aplicaciones externas y a desarrollar semillas con nuevas toxinas.</p></div>
+        </div>
+      </div>
+
+      <div class="ova-callout" data-reveal style="margin-top:32px;">
+        <div class="ova-callout__ico"><iconify-icon icon="mdi:lightbulb-on"></iconify-icon></div>
+        <div><span class="ova-callout__tag">Ten en cuenta</span><p style="margin:8px 0 0;">La ausencia de rotaciones, la falta de diversidad y la implementación inadecuada de refugios aceleran el ciclo de resistencia, lo que eleva los costos y los riesgos para el productor. Por esta razón, el ICA exige el manejo integrado de plagas, el uso de refugios en maíz Bt y el monitoreo constante como estrategias fundamentales para retrasar la aparición de dicha resistencia.</p></div>
+      </div>
+
+      <!-- ════ Sección {{NUM}}.3 · tema6-3 ════ -->
+      <section class="ova-seccion" id="tema6-3" data-reveal>
+        <h2 class="ova-seccion__titulo">El caso colombiano frente al riesgo de introgresión</h2>
+      </section>
+
+      <!-- Figura 10 del diseñador (Imagen 10): el subtema abre directo con la figura, como en el Word -->
+      <figure class="ova-figura ova-figura--plana" data-reveal>
+        <img src="assets/img/curso/figura-10-transgenicos-en-colombia-refugios.webp" alt="En Colombia, la adopción de cultivos modificados genéticamente se ha concentrado principalmente en el maíz y el algodón. La regulación de estas liberaciones está a cargo del Instituto Colombiano Agropecuario (ICA), entidad que exige planes de manejo específicos. Entre esos planes de manejo se incluye la implementación de refugios para el maíz Bt. Cultivo de maíz Bt (modificado genéticamente). Refugio (área sembrada con maíz convencional no Bt, según el porcentaje que exige el ICA). Mazorcas y algodón, una inspectora con una planilla frente a un edificio, el mapa de Colombia y un lote de maíz dividido en dos por una línea." />
+      </figure>
+
+      <p data-reveal>En los centros de diversidad del maíz preocupa la introgresión, es decir, el paso de transgenes a variedades criollas por polinización cruzada. El debate nacional reúne posiciones contrapuestas. Por un lado, los gremios y diversos estudios sectoriales destacan el incremento en la productividad y la optimización de las labores agrícolas. Por el otro, las organizaciones campesinas advierten sobre la creciente dependencia de paquetes tecnológicos, el endeudamiento derivado de eventuales pérdidas de cosechas y el deterioro de su autonomía alimentaria. Ante este escenario, diversas organizaciones y autores proponen que la política pública preserve las zonas de diversidad biológica, fortalezca los sistemas de semillas nativas y criollas, y cuente con un monitoreo independiente que evalúe los impactos agronómicos, económicos y sociales a largo plazo.</p>
+
+      <div class="ova-callout" data-reveal style="margin-top:32px;">
+        <div class="ova-callout__ico"><iconify-icon icon="mdi:information-outline"></iconify-icon></div>
+        <div><span class="ova-callout__tag">Importante</span><p style="margin:8px 0 0;">En países que albergan centros de diversidad genética como México y Colombia, la dispersión de polen y el intercambio de semillas generan una legítima preocupación por la introgresión de transgenes en variedades criollas. Estudios académicos y reportes de organizaciones como la ONIC han advertido sobre los riesgos y la detección de transgenes en maíces nativos. Este fenómeno tiene profundas implicaciones para la preservación en los bancos de semillas comunitarios y para la estabilidad de los mercados locales que priorizan la pureza de sus variedades.</p></div>
+      </div>

@@ -1,0 +1,105 @@
+<style>
+  /* DISEÑO: en teléfono la Tabla 1 (tres columnas) no cabe con el relleno del motor; menos relleno y
+     la primera columna con guion visual. El texto no cambia. Mismo caso que motocicletas/tema1 */
+  @media (max-width: 600px){
+    /* DISEÑO (revisión del diagramador 2026-12-20): relleno corto y guion en todas las celdas, para que la tabla quepa a 390 px */
+    .ova-tabla th, .ova-tabla td{ padding:12px 10px; hyphens:auto; }
+  }
+</style>
+      <header class="ova-screen__head" data-reveal>
+        <div class="ova-screen__eyebrow">Tema {{NUM}}</div>
+        <h1 class="ova-screen__title">La Revolución Verde y su efecto en la producción agrícola</h1>
+      </header>
+
+      <!-- Situación de partida · el cuadro (tabla 1×1) del Word, con sus dos párrafos; rótulo dentro del
+           panel, sin los dos puntos. La negrilla del segundo párrafo es la del Word -->
+      <div data-reveal style="margin-bottom:40px; padding:32px; background:linear-gradient(135deg, color-mix(in srgb, var(--c-acento) 10%, var(--bg-surface)) 0%, var(--bg-surface) 60%); border:1px solid color-mix(in srgb, var(--c-acento) 30%, var(--border-c)); border-radius:var(--r-lg); position:relative; overflow:hidden;">
+        <h3 style="font-family:var(--font-mono); font-size:.78rem; letter-spacing:.18em; text-transform:uppercase; color:var(--c-acento); margin:0 0 16px; display:flex; align-items:center; gap:10px;"><iconify-icon icon="mdi:comment-question-outline" style="font-size:1.1rem;"></iconify-icon> Situación de partida</h3>
+        <p style="margin:0; line-height:1.6;">Don Aurelio aún recuerda el optimismo de los primeros años, cuando las semillas mejoradas llegaron a su región y le entregaron las cosechas más abundantes de su vida. Hoy, dos décadas después, la realidad es contundente: la tierra exige el doble de fertilizante para producir apenas la mitad, las plagas se han vuelto inmunes a los agroquímicos de siempre y su deuda comercial crece sin tregua cada temporada.</p>
+        <p style="margin:16px 0 0; line-height:1.6;"><strong>Esto nos obliga a plantearnos una pregunta incómoda:</strong> ¿por qué un modelo tecnológico que prometía erradicar el hambre terminó agotando los suelos y atrapando a los productores en un ciclo de endeudamiento?</p>
+      </div>
+
+      <!-- Apertura del tema (antes del subtema 2.1): dos párrafos del Word -->
+      <p data-reveal>Aunque la Revolución Verde nació con la premisa de erradicar el hambre y garantizar la seguridad alimentaria global, logró aumentar los rendimientos; sin embargo, según autores como Altieri y Nicholls (2017) y Gliessman (2015), también generó dependencia de insumos y pérdida de diversidad. Su implementación se basó en paquetes tecnológicos de variedades mejoradas de alto rendimiento, fertilizantes de síntesis y plaguicidas. Como consecuencia, se desplazaron las variedades nativas de las comunidades locales, se redujo drásticamente la biodiversidad y se restringieron las alternativas de producción sostenible.</p>
+      <p data-reveal>Este modelo a gran escala impuso la industrialización y la intensificación agrícola como ejes centrales. Al priorizar la eficiencia económica sobre la viabilidad ecológica, el sistema derivó en una producción masiva que hoy se traduce en graves crisis ambientales, tales como la degradación de los suelos, la pérdida de ecosistemas y una dependencia crónica de insumos externos.</p>
+
+      <!-- ════ Sección {{NUM}}.1 · tema2-1 ════ -->
+      <section class="ova-seccion" id="tema2-1" data-reveal>
+        <h2 class="ova-seccion__titulo">Impactos negativos sobre la sostenibilidad</h2>
+      </section>
+
+      <!-- El DI: "Acordeón" · cinco ítems (título en negrilla + párrafo), en el orden del Word. El subtema
+           abre directo con el acordeón: el Word no trae frase que lo anuncie -->
+      <div class="ova-acordeon" data-reveal>
+        <div class="ova-acordeon__item is-open">
+          <button class="ova-acordeon__head"><span><span class="num">01</span> <strong>Degradación del suelo</strong></span><iconify-icon class="ova-acordeon__chev" icon="mdi:chevron-down"></iconify-icon></button>
+          <div class="ova-acordeon__body"><div class="ova-acordeon__body-inner">El uso intensivo y desmedido de fertilizantes químicos y pesticidas priorizó el rendimiento inmediato a expensas de la salud del ecosistema a largo plazo. De acuerdo con Tilman et al. (2002), esta dependencia de insumos externos agota los nutrientes esenciales, altera la estructura edáfica y reduce drásticamente la capacidad productiva del suelo. Igualmente, la labranza mecanizada continua acelera la erosión, provoca la pérdida de materia orgánica y consolida la compactación del terreno.</div></div>
+        </div>
+        <div class="ova-acordeon__item">
+          <button class="ova-acordeon__head"><span><span class="num">02</span> <strong>Eliminación de organismos benéficos</strong></span><iconify-icon class="ova-acordeon__chev" icon="mdi:chevron-down"></iconify-icon></button>
+          <div class="ova-acordeon__body"><div class="ova-acordeon__body-inner">La aplicación indiscriminada de pesticidas químicos no solo combate las plagas, sino que puede reducir la fauna auxiliar importante para los ciclos biogeoquímicos, como lombrices y microorganismos benéficos. Esta pérdida de biodiversidad del suelo puede debilitar su capacidad para autorregularse, suprimir enfermedades de forma natural y mantener su fertilidad biológica.</div></div>
+        </div>
+        <div class="ova-acordeon__item">
+          <button class="ova-acordeon__head"><span><span class="num">03</span> <strong>Contaminación de fuentes hídricas</strong></span><iconify-icon class="ova-acordeon__chev" icon="mdi:chevron-down"></iconify-icon></button>
+          <div class="ova-acordeon__body"><div class="ova-acordeon__body-inner">Gliessman (2015) sostiene que la agricultura industrial y su uso desmedido de agroquímicos detonan un deterioro ecológico generalizado. Los excedentes de estos productos se lavan o escurren hacia ríos, lagos y acuíferos subterráneos. En Colombia, este fenómeno es crítico debido al incremento histórico en el uso de fertilizantes y plaguicidas en regiones agrícolas claves, afectando las cuencas hídricas aledañas a los cultivos de café y banano.</div></div>
+        </div>
+        <div class="ova-acordeon__item">
+          <button class="ova-acordeon__head"><span><span class="num">04</span> <strong>Pérdida de biodiversidad</strong></span><iconify-icon class="ova-acordeon__chev" icon="mdi:chevron-down"></iconify-icon></button>
+          <div class="ova-acordeon__body"><div class="ova-acordeon__body-inner">La simplificación del paisaje mediante monocultivos a gran escala elimina las barreras biológicas naturales, transformando los predios en entornos altamente vulnerables a brotes uniformes de plagas y enfermedades. En el contexto colombiano, esto es evidente en las plantaciones de café, banano, caña de azúcar y palma de aceite, donde se recurre a aspersiones masivas de herbicidas y fungicidas para contener arvenses y fitopatógenos severos como la roya, la sigatoka y la phytophthora.</div></div>
+        </div>
+        <div class="ova-acordeon__item">
+          <button class="ova-acordeon__head"><span><span class="num">05</span> <strong>Dependencia de insumos externos</strong></span><iconify-icon class="ova-acordeon__chev" icon="mdi:chevron-down"></iconify-icon></button>
+          <div class="ova-acordeon__body"><div class="ova-acordeon__body-inner">Este modelo de producción desvinculó a los productores de sus prácticas agrícolas tradicionales e incrementó su dependencia de proveedores externos de insumos. Al respecto, Rosset (2006) argumenta que la industrialización de la agricultura no solo genera vulnerabilidad económica para los pequeños agricultores, sino que también eleva los costos sociales y ambientales al deteriorar la salud de los ecosistemas y de sus comunidades.</div></div>
+        </div>
+      </div>
+
+      <div class="ova-callout" style="margin-top:32px;" data-reveal>
+        <div class="ova-callout__ico"><iconify-icon icon="mdi:information-outline"></iconify-icon></div>
+        <div><span class="ova-callout__tag">Importante</span><p style="margin:8px 0 0;">Las semillas híbridas, pilares de la Revolución Verde, fueron diseñadas para optimizar el rendimiento agrícola, pero si se guarda su semilla, la siguiente generación sale desigual y rinde menos, porque pierde la uniformidad y el vigor del híbrido. Por eso el agricultor debe comprarla en cada ciclo, lo que aumenta los costos y la dependencia. Esta dependencia puede acelerar la pérdida y degradación de las variedades nativas, las cuales constituyen el fundamento de la biodiversidad en los territorios.</p></div>
+      </div>
+
+      <!-- ════ Sección {{NUM}}.2 · tema2-2 ════ -->
+      <section class="ova-seccion" id="tema2-2" data-reveal>
+        <h2 class="ova-seccion__titulo">El paquete de insumos y sus costos ocultos</h2>
+      </section>
+
+      <p data-reveal>Más allá de las semillas, la Revolución Verde engranó un mercado global de insumos que se volvió indispensable para el modelo. Según quienes critican este modelo, el problema no reside tanto en un insumo aislado como en el esquema que los hace indispensables y amplía la dependencia y los costos ambientales y sociales.</p>
+
+      <!-- Tabla 1 del Word: rótulo en negrilla y título literal («Componente del paquete», así está en el
+           Word). El Word no trae fuente debajo. Las celdas no llevan negrilla en el Word -->
+      <p data-reveal style="margin-top:32px; margin-bottom:12px;"><strong>Tabla 1</strong><br><em>Componente del paquete</em></p>
+      <div class="ova-tabla" data-reveal style="margin-top:0; overflow-x:auto;"><table><thead><tr><th>Componente del paquete</th><th>Función declarada</th><th>Costo oculto que traslada al productor</th></tr></thead><tbody>
+        <tr><td>Semilla híbrida o transgénica</td><td>Alto rendimiento por hectárea.</td><td>Compra obligada cada ciclo; pérdida de la semilla propia.</td></tr>
+        <tr><td>Fertilizante de síntesis</td><td>Nutrición rápida del cultivo.</td><td>Acidificación y pérdida de materia orgánica del suelo; dependencia del precio internacional.</td></tr>
+        <tr><td>Herbicida asociado</td><td>Control de arvenses.</td><td>Aparición de malezas tolerantes; necesidad de dosis o mezclas más fuertes.</td></tr>
+        <tr><td>Insecticida y fungicida</td><td>Control de plagas y enfermedades.</td><td>Eliminación de fauna benéfica; resistencia de plagas; intoxicaciones.</td></tr>
+        <tr><td>Crédito de la casa comercial</td><td>Financiación del paquete.</td><td>Endeudamiento del productor; pérdida de capacidad de negociación del precio de venta.</td></tr>
+      </tbody></table></div>
+
+      <p data-reveal style="margin-top:32px;">La aparente rentabilidad del paquete tecnológico puede reducirse o desaparecer al contabilizar sus costos externos. Entre ellos se destacan:</p>
+
+      <!-- Figura 3 del diseñador (Imagen 3 · image3 del Word): donde el Word la incrusta -->
+      <figure class="ova-figura ova-figura--plana" data-reveal>
+        <img src="assets/img/curso/figura-03-costos-externos-del-paquete.webp" alt="La atención médica por intoxicaciones y enfermedades crónicas. La degradación del suelo debido a la pérdida de fertilidad natural y materia orgánica. La contaminación hídrica causada por lixiviados en los acuíferos. Tres escenas: una médica examina a un agricultor, un cultivo seco sobre suelo agrietado y un corte del terreno por donde los lixiviados bajan hasta el agua subterránea." />
+      </figure>
+
+      <p data-reveal>En muchos casos, la viabilidad financiera de este modelo depende de subsidios a fertilizantes o de créditos presuntamente blandos, lo que genera una alta vulnerabilidad ante las fluctuaciones de los precios internacionales.</p>
+
+      <!-- ════ Sección {{NUM}}.3 · tema2-3 ════ -->
+      <section class="ova-seccion" id="tema2-3" data-reveal>
+        <h2 class="ova-seccion__titulo">El reto actual: transición hacia la sostenibilidad</h2>
+      </section>
+
+      <p data-reveal>Las limitaciones ambientales y económicas del modelo agrícola industrial han impulsado el auge de enfoques alternativos como la agroecología, considerada por diversos autores como una de las vías posibles para mitigar los impactos negativos de la Revolución Verde. De acuerdo con Gliessman (2015), esta disciplina no solo optimiza la salud del suelo y la biodiversidad, sino que fortalece la autonomía de los productores rurales al reducir su dependencia de insumos externos. Como resultado, los agroecosistemas desarrollan una mayor resiliencia ante la variabilidad climática y las crisis económicas.</p>
+      <p data-reveal>Para consolidar esta autonomía y restaurar la vitalidad del suelo, se implementan las siguientes prácticas claves:</p>
+
+      <!-- Figura 4 del diseñador (Imagen 4 · image4 del Word): donde el Word la incrusta -->
+      <figure class="ova-figura ova-figura--plana" data-reveal>
+        <img src="assets/img/curso/figura-04-practicas-claves-de-transicion.webp" alt="Rotación de cultivos: interrumpe los ciclos de plagas y enfermedades, al tiempo que equilibra el aprovechamiento de nutrientes en el perfil del suelo. Abonos orgánicos: minimizan los costos de producción mediante el aprovechamiento de los residuos biológicos de la propia unidad productiva. Cultivos intercalados: maximizan el uso del espacio y promueven interacciones benéficas: las leguminosas aportan nitrógeno y las especies aprovechan distintas capas del suelo. Conservación hídrica: optimiza la siembra y retención de agua mediante el uso de coberturas vivas o muertas, zanjas de infiltración y la protección estricta de los nacimientos de agua. Cuatro escenas de finca, una por práctica." />
+      </figure>
+
+      <!-- «Sabías que» (rótulo del Word; en el Word viene con estilo de viñeta, es un recuadro) -->
+      <div class="ova-callout" style="margin-top:32px;" data-reveal>
+        <div class="ova-callout__ico"><iconify-icon icon="mdi:head-question-outline"></iconify-icon></div>
+        <div><span class="ova-callout__tag">Sabías que</span><p style="margin:8px 0 0;">En el Quindío, la agroindustria campesina demuestra la capacidad de los pequeños productores para adaptarse a la variabilidad climática mediante la agroecología. La implementación de cultivos mixtos y técnicas de conservación de suelos ha fortalecido su resiliencia frente a sequías y heladas, permitiéndoles mantener una productividad estable.</p></div>
+      </div>

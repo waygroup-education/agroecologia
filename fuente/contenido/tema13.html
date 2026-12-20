@@ -1,0 +1,162 @@
+<style>
+  /* DISEÑO: en teléfono la Tabla 9 no cabe con el relleno del motor; menos relleno y la primera columna
+     con guion visual. El texto no cambia. Mismo caso que motocicletas/tema1 y fertilizantes/tema2 */
+  @media (max-width: 600px){
+    /* DISEÑO (revisión del diagramador 2026-12-20): relleno corto y guion en todas las celdas, para que la tabla quepa a 390 px */
+    .ova-tabla th, .ova-tabla td{ padding:12px 10px; hyphens:auto; }
+  }
+</style>
+      <header class="ova-screen__head" data-reveal>
+        <div class="ova-screen__eyebrow">Tema {{NUM}}</div>
+        <h1 class="ova-screen__title">Seguridad y salud en el trabajo en contextos rurales</h1>
+      </header>
+
+      <!-- Situación de partida · el cuadro (tabla 1×1) del Word, con sus dos párrafos; rótulo dentro del
+           panel, sin los dos puntos -->
+      <div data-reveal style="margin-bottom:40px; padding:32px; background:linear-gradient(135deg, color-mix(in srgb, var(--c-acento) 10%, var(--bg-surface)) 0%, var(--bg-surface) 60%); border:1px solid color-mix(in srgb, var(--c-acento) 30%, var(--border-c)); border-radius:var(--r-lg); position:relative; overflow:hidden;">
+        <h3 style="font-family:var(--font-mono); font-size:.78rem; letter-spacing:.18em; text-transform:uppercase; color:var(--c-acento); margin:0 0 16px; display:flex; align-items:center; gap:10px;"><iconify-icon icon="mdi:comment-question-outline" style="font-size:1.1rem;"></iconify-icon> Situación de partida</h3>
+        <p style="margin:0; line-height:1.6;">Un trabajador aplica un fungicida a media mañana bajo un sol intenso. Decide trabajar en camiseta y sin guantes porque el overol le genera demasiado calor. Al finalizar la jornada, presenta un fuerte dolor de cabeza y una evidente irritación en la piel de los antebrazos. Al día siguiente, convencido de que su malestar se debió únicamente a la insolación, retoma la misma labor bajo las mismas condiciones de riesgo.</p>
+        <p style="margin:16px 0 0; line-height:1.6;">¿Cuántas de las medidas de protección que conoces dejas de aplicar en tu día a día por costumbre, incomodidad o falta de tiempo?</p>
+      </div>
+
+      <!-- El DI: "Sabías que" (antes de 13.1) -->
+      <div class="ova-callout" data-reveal>
+        <div class="ova-callout__ico"><iconify-icon icon="mdi:head-question-outline"></iconify-icon></div>
+        <div><span class="ova-callout__tag">Sabías que</span><p style="margin:8px 0 0;">En el entorno rural, la seguridad y salud en el trabajo (SST) es fundamental debido a la polivalencia del productor agropecuario, quien suele enfrentar múltiples riesgos en una sola jornada. Sectores claves como la agricultura, la ganadería, la pesca, la silvicultura y la minería a pequeña escala presentan una alta exposición a accidentes laborales y enfermedades profesionales que requieren un enfoque preventivo integral.</p></div>
+      </div>
+
+      <!-- ════ Sección {{NUM}}.1 · tema13-1 ════ -->
+      <section class="ova-seccion" id="tema13-1" data-reveal>
+        <h2 class="ova-seccion__titulo">El SG-SST</h2>
+      </section>
+
+      <!-- Tres párrafos del Word sin rótulo: van como texto corrido -->
+      <p data-reveal>La seguridad y salud en el trabajo en Colombia es un compromiso del Estado, las empresas y los trabajadores. A través de la Ley 1562 de 2012 se inició un proceso mediante el cual todas las empresas deben implementar un Sistema de Gestión de la Seguridad y Salud en el Trabajo (SG-SST), con el objetivo de proteger a los trabajadores de accidentes de trabajo y enfermedades laborales. La normatividad se complementa con el Decreto 1072 de 2015 y la Resolución 0312 de 2019.</p>
+      <p data-reveal>El sistema se estructura mediante el ciclo PHVA, planear, hacer, verificar y actuar, facilitando la mejora continua en la gestión de los riesgos laborales, con un enfoque sistémico y participativo que involucra a la dirección, los trabajadores, los contratistas y demás partes interesadas. Se aplica a todos los trabajadores, contratistas y partes interesadas dentro del centro de trabajo, cubriendo actividades presenciales y modalidades remotas.</p>
+      <p data-reveal>Si trabajas por tu cuenta, puedes afiliarte a una ARL como trabajador independiente; así tendrás cobertura ante accidentes y enfermedades laborales (Ley 1562 de 2012 y Decreto 1072 de 2015).</p>
+
+      <!-- ════ Sección {{NUM}}.2 · tema13-2 ════ -->
+      <section class="ova-seccion" id="tema13-2" data-reveal>
+        <h2 class="ova-seccion__titulo">Principales riesgos en contextos rurales</h2>
+      </section>
+
+      <!-- Tabla 9 del Word: rótulo en negrilla y título literal (en cursiva en el Word). Las cabeceras y la
+           primera columna no llevan negrilla en el Word. El Word no trae fuente bajo la tabla -->
+      <p data-reveal style="margin-bottom:12px;"><strong>Tabla 9</strong><br><em>Principales riesgos en contextos rurales (clasificación según la GTC 45)</em></p>
+      <div class="ova-tabla" data-reveal style="margin-top:0; overflow-x:auto;"><table><thead><tr><th>Tipo de riesgo</th><th>Fuente en la labor agropecuaria</th><th>Consecuencia esperada</th></tr></thead><tbody>
+        <tr><td>Físico</td><td>Exposición prolongada al sol, altas temperaturas, ruido de maquinaria y vibraciones.</td><td>Golpes de calor, deshidratación y pérdida auditiva.</td></tr>
+        <tr><td>Químico</td><td>Uso de herbicidas, pesticidas, fungicidas y fertilizantes; manejo de combustibles y lubricantes en maquinaria y transporte.</td><td>Intoxicaciones agudas o crónicas, dermatitis y afectaciones respiratorias.</td></tr>
+        <tr><td>Biológico</td><td>Contacto con animales, picaduras, mordeduras, hongos, bacterias y material vegetal en descomposición.</td><td>Zoonosis como brucelosis, leptospirosis, rabia o tuberculosis bovina; accidente ofídico; micosis y alergias.</td></tr>
+        <tr><td>Biomecánico</td><td>Trabajo físico repetitivo, cosecha manual, carga de materiales pesados y uso de herramientas durante largas jornadas.</td><td>Lumbalgias, tendinitis y lesiones por esfuerzo repetitivo en espalda, cuello y manos.</td></tr>
+        <tr><td>Psicosocial</td><td>Jornadas extensas, aislamiento geográfico, incertidumbre de ingresos y presión de los tiempos de cosecha.</td><td>Fatiga, estrés y disminución de la capacidad de atención, que a su vez incrementa la accidentalidad.</td></tr>
+        <tr><td>Condiciones de seguridad (mecánico, locativo, trabajo en alturas, tránsito)</td><td>Uso de machetes, guadañas, motosierras y tractores; terrenos irregulares y pisos resbalosos; trabajo en alturas en árboles, techos y bodegas; transporte de carga y desplazamientos por vías rurales.</td><td>Cortes, amputaciones, atrapamientos, caídas, golpes y lesiones traumáticas.</td></tr>
+        <tr><td>Fenómenos naturales</td><td>Tormentas eléctricas, lluvias intensas, deslizamientos y crecientes súbitas.</td><td>Lesiones por descargas eléctricas, derrumbes o arrastre por corrientes.</td></tr>
+      </tbody></table></div>
+
+      <p data-reveal style="margin-top:32px;">Para el trabajo en alturas (árboles, techos, bodegas), consulta los requisitos de la Resolución 4272 de 2021 del Ministerio del Trabajo.</p>
+
+      <!-- El DI: "Importante". «está estrictamente prohibido bajo ninguna circunstancia» va literal
+           (error de origen reportado; no se corrige) -->
+      <div class="ova-callout" data-reveal style="margin-top:32px;">
+        <div class="ova-callout__ico"><iconify-icon icon="mdi:information-outline"></iconify-icon></div>
+        <div><span class="ova-callout__tag">Importante</span><p style="margin:8px 0 0;">Los agroquímicos, específicamente pesticidas y fertilizantes, representan el mayor factor de riesgo químico en la actividad agrícola. Asimismo, los combustibles y aceites utilizados en el transporte y la maquinaria pesada constituyen sustancias altamente peligrosas cuyo vertido en ríos, quebradas o cualquier cuerpo de agua está estrictamente prohibido bajo ninguna circunstancia.</p></div>
+      </div>
+
+      <!-- ════ Sección {{NUM}}.3 · tema13-3 ════ -->
+      <section class="ova-seccion" id="tema13-3" data-reveal>
+        <h2 class="ova-seccion__titulo">La salud del agricultor expuesto a plaguicidas</h2>
+      </section>
+
+      <!-- Las cifras (3.930 casos, 2019) se quedan en el párrafo donde el Word las trae; no se sacan a KPI -->
+      <p data-reveal>En Colombia la realidad de la exposición a plaguicidas es preocupante. El Sistema de Vigilancia en Salud Pública (SIVIGILA) reportó 3.930 casos de intoxicación por plaguicidas en 2019 (Instituto Nacional de Salud, 2020), con aumentos en departamentos de vocación agrícola. Estas cifras oficiales probablemente subestiman la magnitud real del problema, debido a que muchos casos no se reportan adecuadamente.</p>
+      <p data-reveal>Los eventos incluyen intoxicaciones agudas, mareos, vómitos, desmayos durante las fumigaciones, y efectos crónicos por exposiciones repetidas a bajas dosis. La literatura científica en salud ocupacional advierte de manera consistente que las exposiciones repetidas a mezclas de agroquímicos incrementan riesgos neurológicos, endocrinos y reproductivos, especialmente cuando las aplicaciones se realizan sin protección adecuada y bajo altas temperaturas.</p>
+
+      <!-- DISEÑO: la conducta ante una intoxicación es un párrafo sin rótulo en el Word; va en un panel sobrio
+           con icono (sin etiqueta: el Word no la trae) para que no se pierda entre el texto corrido -->
+      <div data-reveal style="margin-top:24px; padding:24px 28px; background:var(--bg-surface); border:1px solid var(--border-c); border-radius:var(--r-lg); display:flex; gap:18px; align-items:flex-start;">
+        <div style="flex:none; width:44px; height:44px; border-radius:12px; background:var(--grad-brand); display:grid; place-items:center; color:#fff;"><iconify-icon icon="mdi:phone-alert" style="font-size:1.3rem;"></iconify-icon></div>
+        <p style="margin:0; line-height:1.6;">Ante síntomas de intoxicación, suspende la labor, retira la ropa contaminada, lava la piel con agua abundante, llama al 123 o a CISPROQUIM y lleva la etiqueta del producto al centro de salud.</p>
+      </div>
+
+      <!-- El DI: "Ten en cuenta" -->
+      <div class="ova-callout" data-reveal style="margin-top:32px;">
+        <div class="ova-callout__ico"><iconify-icon icon="mdi:lightbulb-on"></iconify-icon></div>
+        <div><span class="ova-callout__tag">Ten en cuenta</span><p style="margin:8px 0 0;">La prevención efectiva va más allá de la simple distribución de equipos de protección. Una de las medidas de mayor jerarquía para prevenir intoxicaciones (ver 13.4) es reducir la carga química desde el origen, por ejemplo, con una transición hacia sistemas agroecológicos que dependan menos de estos insumos.</p></div>
+      </div>
+
+      <!-- ════ Sección {{NUM}}.4 · tema13-4 ════ -->
+      <section class="ova-seccion" id="tema13-4" data-reveal>
+        <h2 class="ova-seccion__titulo">Jerarquía de controles e implementos de protección para el trabajo en el cultivo</h2>
+      </section>
+
+      <p data-reveal>Antes de elegir un equipo de protección, conviene preguntarse si el peligro se puede quitar o reducir en su origen. El Decreto 1072 de 2015 (art. 2.2.4.6.24) ordena las medidas de prevención y control de la más a la menos eficaz, y los implementos de protección ocupan el último lugar:</p>
+
+      <!-- El DI: "Acordeón" · cinco ítems, en el orden de la jerarquía (el número lo pone el componente) -->
+      <div class="ova-acordeon" data-reveal style="margin-top:16px;">
+        <div class="ova-acordeon__item is-open">
+          <button class="ova-acordeon__head"><span><span class="num">01</span> <strong>Eliminación</strong></span><iconify-icon class="ova-acordeon__chev" icon="mdi:chevron-down"></iconify-icon></button>
+          <div class="ova-acordeon__body"><div class="ova-acordeon__body-inner">Suprimir el peligro. Por ejemplo, cosechar o podar desde el suelo con herramientas de mango largo para no subir al árbol, o controlar una plaga con prácticas culturales sin necesidad de aplicar un plaguicida.</div></div>
+        </div>
+        <div class="ova-acordeon__item">
+          <button class="ova-acordeon__head"><span><span class="num">02</span> <strong>Sustitución</strong></span><iconify-icon class="ova-acordeon__chev" icon="mdi:chevron-down"></iconify-icon></button>
+          <div class="ova-acordeon__body"><div class="ova-acordeon__body-inner">Cambiar lo peligroso por algo menos peligroso. Por ejemplo, reemplazar un plaguicida de alta toxicidad por un biopreparado, por control biológico o por un producto de menor peligrosidad.</div></div>
+        </div>
+        <div class="ova-acordeon__item">
+          <button class="ova-acordeon__head"><span><span class="num">03</span> <strong>Controles de ingeniería</strong></span><iconify-icon class="ova-acordeon__chev" icon="mdi:chevron-down"></iconify-icon></button>
+          <div class="ova-acordeon__body"><div class="ova-acordeon__body-inner">Aislar o proteger a la persona del peligro con equipos o instalaciones. Por ejemplo, guardas en las partes móviles de la maquinaria, tractores con estructura de protección contra vuelcos, equipos de aspersión sin fugas y sitios con sombra e hidratación para la labor al sol.</div></div>
+        </div>
+        <div class="ova-acordeon__item">
+          <button class="ova-acordeon__head"><span><span class="num">04</span> <strong>Controles administrativos</strong></span><iconify-icon class="ova-acordeon__chev" icon="mdi:chevron-down"></iconify-icon></button>
+          <div class="ova-acordeon__body"><div class="ova-acordeon__body-inner">Organizar el trabajo para reducir la exposición: capacitación, procedimientos de trabajo seguro, horarios que eviten las horas de mayor calor, pausas y rotación de tareas, señalización de los lotes recién aplicados y almacenamiento seguro de los agroquímicos.</div></div>
+        </div>
+        <div class="ova-acordeon__item">
+          <button class="ova-acordeon__head"><span><span class="num">05</span> <strong>Elementos de protección personal</strong></span><iconify-icon class="ova-acordeon__chev" icon="mdi:chevron-down"></iconify-icon></button>
+          <div class="ova-acordeon__body"><div class="ova-acordeon__body-inner">Es la última barrera: reduce la gravedad de la lesión o de la exposición, pero no elimina el peligro. Se usa junto con las medidas anteriores y no en lugar de ellas.</div></div>
+        </div>
+      </div>
+
+      <!-- Cierre del caso de la situación de partida: el mismo panel, sin rótulo (el Word no lo trae) -->
+      <div data-reveal style="margin-top:32px; padding:32px; background:linear-gradient(135deg, color-mix(in srgb, var(--c-acento) 10%, var(--bg-surface)) 0%, var(--bg-surface) 60%); border:1px solid color-mix(in srgb, var(--c-acento) 30%, var(--border-c)); border-radius:var(--r-lg);">
+        <p style="margin:0; line-height:1.6;">En la situación de partida, la protección del trabajador dependía solo del overol y de los guantes, es decir, del último nivel. Antes de exigir el equipo, convendría revisar si el fungicida podía sustituirse o si la aplicación podía programarse en las horas más frescas. Para complementar esas medidas, estos son los implementos de protección:</p>
+      </div>
+
+      <p data-reveal style="margin-top:24px;">Elige cada implemento de protección según el riesgo de la labor: sombrero y ropa de manga larga para el sol; guantes y calzado resistente para herramientas cortantes y terrenos con serpientes; protección auditiva cerca de maquinaria. Para aplicar plaguicidas, el equipo de protección es distinto (respirador con filtros, guantes de nitrilo, gafas de seguridad y traje impermeable); consulta el curso de Buenas Prácticas Agrícolas (BPA).</p>
+
+      <!-- Figura 21 del diseñador (Imagen 21): donde el Word la incrusta, tras «Elige cada implemento…».
+           El alt carga la tabla completa, fila por fila -->
+      <figure class="ova-figura ova-figura--plana" data-reveal>
+        <img src="assets/img/curso/figura-21-implementos-de-proteccion.webp" alt="Tabla de dos columnas: implemento y uso recomendado. Gorro o sombrero de ala ancha: protección del rostro, el cuello y las orejas frente a los rayos solares. Gafas transparentes: protección de los ojos en procesos con maquinaria y movimiento de tierra. Gafas con filtro UV certificadas: protección ocular durante los recorridos de vigilancia y revisión de las actividades agropecuarias. Overol de manga larga: se recomienda su uso en el desarrollo de todas las actividades agropecuarias. Botas de caucho, caña alta: recorridos en campo y protección de los pies; en zonas con serpientes, usar polainas. Guantes de trabajo: protección de manos en tareas de deshierbe y uso de machete y azadón. Protector solar: aplicación diaria en cara, cuello, orejas y brazos, repitiendo de 3 a 4 veces al día. Para aplicar plaguicidas: respirador con filtros, guantes de nitrilo, gafas de seguridad y traje impermeable para evitar la exposición a plaguicidas." />
+      </figure>
+
+      <!-- ════ Sección {{NUM}}.5 · tema13-5 ════ -->
+      <section class="ova-seccion" id="tema13-5" data-reveal>
+        <h2 class="ova-seccion__titulo">Accidentes frecuentes y enfermedades de origen laboral</h2>
+      </section>
+
+      <!-- El DI: "Comparativo" · tabla 2×2 (cabeceras sin negrilla en el Word; cada celda es un solo
+           párrafo y va entero, sin partirlo en lista). El subtema abre con el componente: el Word no trae
+           frase que lo anuncie -->
+      <div class="ova-vs" data-reveal style="margin-bottom:16px;">
+        <div class="ova-vs__card">
+          <h3>Accidentes de mayor frecuencia</h3>
+          <p>Caídas al mismo nivel o desde alturas al trabajar en bodegas o establos. Cortes y amputaciones por uso de machetes, motosierras o guadañas. Atropellos o atrapamientos con tractores y otras maquinarias agrícolas. Mordeduras de serpientes, arañas y perros, o cornadas de ganado. Accidentes por transporte de carga o manipulación inadecuada de herramientas.</p>
+        </div>
+        <div class="ova-vs__divider">VS</div>
+        <div class="ova-vs__card ova-vs__card--alt">
+          <h3>Enfermedades de origen laboral</h3>
+          <p>Respiratorias, por intoxicación crónica con agroquímicos y alergias al polvo orgánico. Musculoesqueléticas: lumbalgias, tendinitis y lesiones por esfuerzo repetitivo. Cutáneas: dermatitis por contacto con fertilizantes, pesticidas o animales. Trastornos auditivos por exposición prolongada a maquinaria ruidosa. Golpes de calor y deshidratación por exposición prolongada al sol.</p>
+        </div>
+      </div>
+
+      <!-- DISEÑO: «Ten en cuenta» y «Para reflexionar» lado a lado, en el orden del Word, para no apilar
+           recuadros al cierre del tema -->
+      <div class="ova-grid-2" data-reveal style="margin-top:32px; align-items:stretch;">
+        <div class="ova-callout" style="margin:0;">
+          <div class="ova-callout__ico"><iconify-icon icon="mdi:lightbulb-on"></iconify-icon></div>
+          <div><span class="ova-callout__tag">Ten en cuenta</span><p style="margin:8px 0 0;">Las labores agrícolas y pecuarias conllevan riesgos inherentes que pueden provocar desde lesiones leves hasta la invalidez o la muerte del trabajador. Por ello, identificar los siniestros más comunes en la finca es el primer paso fundamental para diseñar estrategias de prevención eficaces que mitiguen su ocurrencia y protejan el capital humano.</p></div>
+        </div>
+        <div class="ova-callout" style="margin:0;">
+          <div class="ova-callout__ico"><iconify-icon icon="mdi:thought-bubble-outline"></iconify-icon></div>
+          <div><span class="ova-callout__tag">Para reflexionar</span><p style="margin:8px 0 0;">Haz un recorrido mental por un día de trabajo en tu finca e identifica el momento exacto en que te expones a cada una de las siete clases de riesgo. Este ejercicio es, fundamentalmente, la primera matriz de peligros de tu unidad productiva.</p></div>
+        </div>
+      </div>

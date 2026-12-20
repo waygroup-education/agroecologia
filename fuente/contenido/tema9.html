@@ -1,0 +1,164 @@
+<style>
+  /* Nota provisional de revisión bajo la Figura 13 (arquitecto 2026-12-20); se borra con la figura corregida */
+  .wg-nota-error{ display:flex; gap:10px; align-items:flex-start; margin:12px 0 0; padding:12px 16px; font-size:.92rem; line-height:1.5; color:#B42318; background:#FEF3F2; border:1px solid #FDA29B; border-left:4px solid #D92D20; border-radius:8px; }
+  .wg-nota-error iconify-icon{ font-size:1.2rem; flex-shrink:0; margin-top:2px; }
+  [data-version="oscura"] .wg-nota-error{ color:#FECDCA; background:color-mix(in srgb, #D92D20 18%, transparent); border-color:#F97066; }
+  /* DISEÑO: en teléfono las Tablas 6 y 7 no caben con el relleno del motor; menos relleno y la primera
+     columna con guion visual (mismo caso que motocicletas/tema1). El texto no cambia */
+  @media (max-width: 600px){
+    /* DISEÑO (revisión del diagramador 2026-12-20): relleno corto y guion en todas las celdas, para que la tabla quepa a 390 px */
+    .ova-tabla th, .ova-tabla td{ padding:12px 10px; hyphens:auto; }
+  }
+</style>
+      <header class="ova-screen__head" data-reveal>
+        <div class="ova-screen__eyebrow">Tema {{NUM}}</div>
+        <h1 class="ova-screen__title">Deficiencias nutricionales del suelo y métodos de corrección</h1>
+      </header>
+
+      <!-- Este tema no trae «Situación de partida» en el Word: abre con tres párrafos y una figura -->
+      <p data-reveal>El suelo es mucho más que el soporte físico de la vegetación: es un sistema vivo y dinámico que interactúa con el agua, la atmósfera y los componentes biológicos para generar la fertilidad de la tierra. En la agricultura tradicional, este ecosistema manifiesta su estado de salud a través del aspecto, color, vigor e incluso el aroma de los cultivos, permitiendo al agricultor interpretar sus necesidades. Una de las expresiones más evidentes de este diálogo son las deficiencias de nutrientes, factores críticos que limitan el rendimiento de las cosechas, condicionan la calidad de los alimentos y, en última instancia, comprometen la seguridad alimentaria de comunidades enteras (Marschner, 2012). Expresiones tradicionales como “suelos cansados”, para referirse a la degradación de la tierra por el monocultivo continuo, o “plantas tristes”, asociadas a la deficiencia de nutrientes, reflejan con exactitud el mismo principio científico que dicta la necesidad de un equilibrio nutricional en los cultivos.</p>
+      <p data-reveal>Para desarrollarse plenamente, las plantas exigen una nutrición equilibrada basada en elementos químicos esenciales.</p>
+      <p data-reveal>Entre estos destacan:</p>
+
+      <!-- Figura 13 del diseñador (image13 del Word). Trae una errata (ERRORES-ORIGEN F4: «especificas» sin tilde).
+           Por decisión del arquitecto (2026-12-20) se publica así, con una nota en rojo debajo, hasta que el diseñador la
+           devuelva corregida con el mismo número. Al llegar: reemplazar el .webp y BORRAR la nota -->
+      <figure class="ova-figura ova-figura--plana" data-reveal>
+        <img src="assets/img/curso/figura-13-nutrientes-y-sintomas.webp" alt="Macronutrientes: nitrógeno, fósforo, potasio, calcio, magnesio y azufre (N, P, K, Ca, Mg, S). Micronutrientes: hierro, manganeso, zinc, cobre, boro, molibdeno, cloro y níquel (Fe, Mn, Zn, Cu, B, Mo, Cl, Ni). La escasez de cualquiera de estos componentes altera el metabolismo vegetal y se manifiesta mediante sintomatologías específicas. 1. Clorosis (amarillamiento). Hojas amarillas. 2. Necrosis marginal. Bordes secos. 3. Tallos débiles. Tallos frágiles. 4. Fallas en la floración. 5. Malformaciones en los frutos. Una planta con las raíces a la vista en un corte del suelo y cinco fotos de los síntomas." />
+      </figure>
+      <!-- NOTA PROVISIONAL de revisión (no es texto del curso; va en la capa editorial). Se borra con la figura corregida -->
+      <p class="wg-nota-error" data-reveal><iconify-icon icon="mdi:alert-circle-outline"></iconify-icon> <span><strong>Observación (figura pendiente de corrección):</strong> en la franja «La escasez de cualquiera de estos componentes…» dice «especificas»; debe decir «específicas».</span></p>
+
+      <!-- ════ Sección {{NUM}}.1 · tema9-1 ════ -->
+      <section class="ova-seccion" id="tema9-1" data-reveal>
+        <h2 class="ova-seccion__titulo">Nutrientes esenciales y síntomas de deficiencia</h2>
+      </section>
+
+      <!-- Tabla 6 del Word: rótulo en negrilla y título literal (en cursiva en el Word). El subtema abre
+           con la tabla: el Word no trae frase que la anuncie. Sin fuente bajo la tabla ni negrilla en las celdas -->
+      <p data-reveal style="margin-bottom:12px;"><strong>Tabla 6</strong><br><em>Nutrientes y síntomas de deficiencia</em></p>
+      <div class="ova-tabla" data-reveal style="margin-top:0; margin-bottom:12px; overflow-x:auto;"><table><thead><tr><th>Nutriente</th><th>Función principal</th><th>Síntoma visible de deficiencia</th></tr></thead><tbody>
+        <tr><td>Nitrógeno (N)</td><td>Crecimiento vegetativo y formación de proteínas y clorofila.</td><td>Amarillamiento general que comienza en las hojas más viejas; plantas de porte pequeño y follaje pálido.</td></tr>
+        <tr><td>Fósforo (P)</td><td>Desarrollo radicular, floración y formación de frutos y semillas.</td><td>Coloraciones moradas o rojizas en hojas y tallos; retraso en la floración y raíces poco desarrolladas.</td></tr>
+        <tr><td>Potasio (K)</td><td>Regulación hídrica, llenado de frutos y resistencia a enfermedades.</td><td>Bordes de las hojas secos y quemados, comenzando por las hojas viejas; frutos pequeños y de mala calidad.</td></tr>
+        <tr><td>Calcio (Ca)</td><td>Formación de las paredes celulares y firmeza de los tejidos.</td><td>Pudrición apical en tomate y pimentón; puntos de crecimiento deformes o muertos.</td></tr>
+        <tr><td>Magnesio (Mg)</td><td>Componente central de la clorofila.</td><td>Amarillamiento entre las nervaduras de las hojas viejas, que permanecen verdes.</td></tr>
+        <tr><td>Azufre (S)</td><td>Síntesis de proteínas y aceites esenciales.</td><td>Amarillamiento general que inicia en las hojas nuevas, a diferencia del nitrógeno.</td></tr>
+        <tr><td>Hierro (Fe)</td><td>Síntesis de clorofila y respiración celular.</td><td>Clorosis entre nervaduras en las hojas jóvenes; frecuente en suelos alcalinos o calizos.</td></tr>
+        <tr><td>Zinc (Zn) y Boro (B)</td><td>Crecimiento de brotes, cuajado de frutos y desarrollo de semillas.</td><td>Hojas pequeñas y arrosetadas, entrenudos cortos, frutos agrietados o con mal cuajado.</td></tr>
+      </tbody></table></div>
+      <!-- Párrafo del Word bajo la tabla (no lleva «Fuente:»): va literal, como nota de la tabla -->
+      <p data-reveal style="margin-top:12px;">Micronutrientes: hierro, manganeso, zinc, cobre, boro, molibdeno, cloro y níquel.</p>
+
+      <div class="ova-callout" data-reveal style="margin-top:32px;">
+        <div class="ova-callout__ico"><iconify-icon icon="mdi:information-outline"></iconify-icon></div>
+        <div><span class="ova-callout__tag">Importante</span><p style="margin:8px 0 0;">Es fundamental diferenciar los síntomas de deficiencia nutricional de las afecciones causadas por plagas o enfermedades. Para un diagnóstico preciso, se recomienda realizar una evaluación integral que vaya más allá de la inspección foliar. Es necesario analizar todo el ciclo fenológico de la planta y revisar el historial del lote, incluyendo los cultivos anteriores, el plan de aplicaciones y el rendimiento histórico del suelo.</p></div>
+      </div>
+
+      <!-- ════ Sección {{NUM}}.2 · tema9-2 ════ -->
+      <section class="ova-seccion" id="tema9-2" data-reveal>
+        <h2 class="ova-seccion__titulo">El pH del suelo y la disponibilidad de nutrientes</h2>
+      </section>
+
+      <p data-reveal>La presencia de un nutriente en el suelo no garantiza su asimilación por parte de la planta. Si este no se encuentra disuelto en el agua, permanece insolubilizado en forma mineral; un estado en el que las raíces son incapaces de absorberlo.</p>
+      <p data-reveal>En este proceso, el pH del suelo juega un papel decisivo. Por ejemplo:</p>
+
+      <!-- Figura 22 del diseñador (Imagen 22; es la image14 del Word): donde el Word la incrusta -->
+      <figure class="ova-figura ova-figura--plana" data-reveal>
+        <img src="assets/img/curso/figura-22-ph-del-suelo.webp" alt="Suelos alcalinos o calizos, pH elevado: en terrenos alcalinos o calizos, la deficiencia de hierro es muy común debido a su baja solubilidad en agua. Clorosis férrica (en hojas). Hierro con baja disponibilidad en suelos alcalinos o calizos. Suelos ácidos, pH bajo: en suelos ácidos disminuye la disponibilidad de fósforo, calcio y magnesio, mientras que la solubilidad del aluminio se incrementa hasta alcanzar niveles que pueden resultar tóxicos para el sistema radicular. Raíces afectadas por toxicidad de aluminio. Menor disponibilidad de fósforo, calcio y magnesio y mayor solubilidad de aluminio en suelos ácidos. pH del suelo: escala de 4 a 9, de más ácido a más alcalino. Dos plantas con sus raíces a la vista, una de hojas amarillas en suelo claro y otra en suelo oscuro." />
+      </figure>
+
+      <!-- Tabla 7 del Word: rótulo en negrilla y título literal (en cursiva en el Word). Sin fuente bajo la tabla -->
+      <p data-reveal style="margin-top:32px; margin-bottom:12px;"><strong>Tabla 7</strong><br><em>pH del suelo y su implicación para el manejo</em></p>
+      <div class="ova-tabla" data-reveal style="margin-top:0; overflow-x:auto;"><table><thead><tr><th>Rango de pH</th><th>Clasificación</th><th>Implicación para el manejo</th></tr></thead><tbody>
+        <tr><td>Menor a 5,1</td><td>Muy fuerte o extremadamente ácido</td><td>Alta probabilidad de toxicidad por aluminio; se requiere encalado y aporte fuerte de materia orgánica.</td></tr>
+        <tr><td>5,1 a 5,5</td><td>Fuertemente ácido</td><td>Disponibilidad limitada de fósforo, calcio y magnesio; encalado correctivo según análisis.</td></tr>
+        <tr><td>5,6 a 6,0</td><td>Moderadamente ácido</td><td>Buena disponibilidad para la mayoría de cultivos; el encalado se define según el análisis y la sensibilidad del cultivo.</td></tr>
+        <tr><td>6,1 a 6,5</td><td>Ligeramente ácido</td><td>Rango de mejor disponibilidad general de nutrientes para la mayoría de cultivos.</td></tr>
+        <tr><td>6,6 a 7,3</td><td>Neutro</td><td>Condición favorable; se privilegia el mantenimiento con materia orgánica.</td></tr>
+        <tr><td>7,4 a 7,8</td><td>Ligeramente alcalino</td><td>Comienzan a presentarse deficiencias de hierro, zinc y manganeso.</td></tr>
+        <tr><td>Mayor a 7,8</td><td>Moderada a fuertemente alcalino o calizo</td><td>Carencias marcadas de micronutrientes; se corrige con materia orgánica y enmiendas acidificantes.</td></tr>
+      </tbody></table></div>
+
+      <div class="ova-callout" data-reveal style="margin-top:32px;">
+        <div class="ova-callout__ico"><iconify-icon icon="mdi:lightbulb-on"></iconify-icon></div>
+        <div><span class="ova-callout__tag">Ten en cuenta</span><p style="margin:8px 0 0;">Antes de incorporar enmiendas o fertilizantes, es fundamental realizar un análisis de suelo. Intervenir el terreno sin un diagnóstico preciso puede intensificar los desequilibrios nutricionales, elevar innecesariamente los costos de producción y dejar sin resolver las deficiencias visibles en el cultivo.</p></div>
+      </div>
+
+      <!-- ════ Sección {{NUM}}.3 · tema9-3 ════ -->
+      <section class="ova-seccion" id="tema9-3" data-reveal>
+        <h2 class="ova-seccion__titulo">Diagnóstico del suelo</h2>
+      </section>
+
+      <!-- El DI: "Comparativo" · tabla 2×2 del Word (cabecera y una celda por lado). Las cabeceras no van
+           en negrilla en el Word; cada celda es un solo párrafo y va entera -->
+      <div class="ova-vs" data-reveal style="margin-bottom:16px;">
+        <div class="ova-vs__card">
+          <h3>Métodos empíricos del agricultor</h3>
+          <p>Color: un suelo oscuro indica mayor contenido de materia orgánica. Olor: el aroma a tierra mojada, producto de los actinomicetos, es señal de vida. Textura al tacto: la suavidad y la capacidad de formar agregados estables muestran buena estructura. Presencia de lombrices: indicador directo de biodiversidad y equilibrio del sistema.</p>
+        </div>
+        <div class="ova-vs__divider">VS</div>
+        <div class="ova-vs__card ova-vs__card--alt">
+          <h3>Herramientas de la ciencia del suelo</h3>
+          <p>Análisis fisicoquímico de laboratorio, que determina textura, pH, materia orgánica, capacidad de intercambio catiónico y contenido de macro y micronutrientes. Pruebas de infiltración y densidad aparente para evaluar compactación. Conteo de macrofauna y análisis microbiológico para valorar la actividad biológica del suelo.</p>
+        </div>
+      </div>
+
+      <div class="ova-callout" data-reveal style="margin-top:32px;">
+        <div class="ova-callout__ico"><iconify-icon icon="mdi:head-question-outline"></iconify-icon></div>
+        <div><span class="ova-callout__tag">Dato curioso</span><p style="margin:8px 0 0;">Las lombrices actúan como ingenieras naturales del suelo, debido a que sus galerías optimizan la infiltración de agua y la oxigenación de las raíces. De acuerdo con la FAO (2020), un suelo saludable puede albergar hasta 2 millones de lombrices por hectárea, las cuales procesan la materia orgánica para transformarla en humus de alta fertilidad.</p></div>
+      </div>
+
+      <!-- ════ Sección {{NUM}}.4 · tema9-4 ════ -->
+      <section class="ova-seccion" id="tema9-4" data-reveal>
+        <h2 class="ova-seccion__titulo">Métodos de corrección desde el enfoque agroecológico</h2>
+      </section>
+
+      <p data-reveal>En muchos casos, corregir las deficiencias del suelo no exige depender de fertilizantes sintéticos. La agricultura agroecológica y campesina muestra que el uso de soluciones locales, económicas y sostenibles es una vía eficaz.</p>
+
+      <!-- El DI: "Carrusel" · cinco tarjetas en el orden del Word, título en negrilla. «Rhizobium» va en
+           cursiva como en el Word. DISEÑO: dos por vista en escritorio -->
+      <div class="ova-carrusel ova-carrusel--tarjetas" data-reveal data-ova-visibles="2" style="margin-top:16px;">
+        <div class="ova-carrusel__track-wrap"><div class="ova-carrusel__track">
+          <div class="ova-carrusel__slide"><iconify-icon icon="mdi:sprout"></iconify-icon><h4><strong>Materia orgánica viva</strong></h4><p>El uso de compost, bocashi y humus de lombriz no solo aporta nutrientes de forma progresiva, sino que regenera la estructura del suelo y mejora la retención de agua. Sanamos la causa, no solo el síntoma.</p></div>
+          <div class="ova-carrusel__slide"><iconify-icon icon="mdi:bacteria-outline"></iconify-icon><h4><strong>Aliados fijadores de nitrógeno</strong></h4><p>Asociar tus cultivos con leguminosas (como fríjol, haba o arveja) permite que las bacterias <em>Rhizobium</em> capturen el nitrógeno del aire y lo inyecten directamente al suelo de forma natural.</p></div>
+          <div class="ova-carrusel__slide"><iconify-icon icon="mdi:rotate-right"></iconify-icon><h4><strong>Rotación estratégica de cultivos</strong></h4><p>Alternar especies con diferentes necesidades nutricionales y raíces de diferente profundidad evita el agotamiento selectivo de la tierra y rompe ciclos de plagas.</p></div>
+          <div class="ova-carrusel__slide"><iconify-icon icon="mdi:terrain"></iconify-icon><h4><strong>Minerales y enmiendas locales</strong></h4><p>Ajustar el pH y aportar calcio o fósforo suele ser más sencillo y económico con insumos de la región como ceniza de leña, cal agrícola, roca fosfórica o harina de huesos.</p></div>
+          <div class="ova-carrusel__slide"><iconify-icon icon="mdi:flask-outline"></iconify-icon><h4><strong>Biofertilizantes y bioles líquidos</strong></h4><p>Excelentes para corregir carencias específicas en pleno desarrollo del cultivo, a la vez que activan los microorganismos que liberan los nutrientes bloqueados en el suelo.</p></div>
+        </div></div>
+        <div class="ova-carrusel__nav"><div class="ova-carrusel__dots"></div><div class="ova-carrusel__arrows"><button class="ova-carrusel__arrow" data-ova-carrusel-prev><iconify-icon icon="mdi:arrow-left"></iconify-icon></button><button class="ova-carrusel__arrow" data-ova-carrusel-next><iconify-icon icon="mdi:arrow-right"></iconify-icon></button></div></div>
+      </div>
+
+      <!-- El DI: "Modal" · botón con el título literal. En la ventana va todo lo que sigue hasta el final
+           del subtema: los tres párrafos y la lista forman una sola idea (el saber, la cita en cursiva del
+           Word y su explicación) y el Word no trae nada más antes de {{NUM}}.5 -->
+      <div data-reveal style="text-align:center; margin-top:16px;"><button class="ova-btn ova-btn--outline" data-ova-modal-open="modal-saber-campesino-cauca"><iconify-icon icon="mdi:sprout-outline"></iconify-icon> Un saber campesino del Cauca</button></div>
+      <div class="ova-modal" id="modal-saber-campesino-cauca"><div class="ova-modal__dialog">
+        <div class="ova-modal__head"><h3><strong>Un saber campesino del Cauca</strong></h3><button class="ova-modal__close" data-ova-modal-close><iconify-icon icon="mdi:close"></iconify-icon></button></div>
+        <div class="ova-modal__body">
+          <p>La experiencia campesina en el Cauca ilustra la sabiduría de la agricultura ancestral:</p>
+          <p style="padding-left:16px; border-left:3px solid var(--c-acento);"><em>En muchas fincas del Cauca se siembra maíz con fríjol y calabaza porque las plantas se ayudan entre ellas y se gasta menos en abono.</em></p>
+          <p>Hoy la ciencia respalda este conocimiento tradicional bajo los conceptos de agrosistemas diversificados y asociatividad regenerativa. Esta sinergia natural funciona de forma perfecta:</p>
+          <ul>
+            <li>El maíz actúa como soporte estructural.</li>
+            <li>El fríjol fija nitrógeno en el suelo.</li>
+            <li>La calabaza cubre la superficie para retener la humedad y controlar las arvenses (malas hierbas).</li>
+          </ul>
+        </div>
+        <div class="ova-modal__foot"><button class="ova-btn ova-btn--outline" data-ova-modal-close>Cerrar</button></div>
+      </div></div>
+
+      <!-- ════ Sección {{NUM}}.5 · tema9-5 ════ -->
+      <section class="ova-seccion" id="tema9-5" data-reveal>
+        <h2 class="ova-seccion__titulo">El dilema de los fertilizantes sintéticos</h2>
+      </section>
+
+      <!-- El «lo invitamos» (usted) es del Word -->
+      <p data-reveal>Para conocer sobre este tema, lo invitamos a ver el siguiente video.</p>
+
+      <!-- Video 2 (el DI: «(Vincular video 2 https://www.youtube.com/watch?v=DHFtdcEtC1c )», en {{NUM}}.5): enlace de YouTube del Word -->
+      <div class="ova-video" data-reveal style="margin:24px 0 0;">
+        <div class="ova-video__frame" style="position:relative; padding-top:56.25%; border-radius:var(--r-lg); overflow:hidden; background:#000;">
+          <iframe src="https://www.youtube.com/embed/DHFtdcEtC1c" title="Video 2 · El dilema de los fertilizantes sintéticos" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="position:absolute; inset:0; width:100%; height:100%;"></iframe>
+        </div>
+      </div>

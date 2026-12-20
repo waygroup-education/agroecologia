@@ -1,0 +1,232 @@
+<style>
+  /* DISEÑO: en teléfono la Tabla 8 no cabe con el relleno del motor; menos relleno (mismo arreglo local
+     que motocicletas/tema1 y fertilizantes/tema2). El texto no cambia */
+  @media (max-width: 600px){
+    /* DISEÑO (revisión del diagramador 2026-12-20): relleno corto y guion en todas las celdas, para que la tabla quepa a 390 px */
+    .ova-tabla th, .ova-tabla td{ padding:12px 10px; hyphens:auto; }
+  }
+  /* DISEÑO: la Figura 15 es vertical; en escritorio se limita a 720 px de ancho, centrada
+     (como motocicletas/tema1) */
+  .wg-figura-vertical img{ max-width:min(720px, 100%); margin-inline:auto; display:block; }
+  /* DISEÑO: el subtítulo de cuerpo (párrafo en negrilla del Word) va un escalón bajo el h2 y la negrilla
+     no sube el peso a 900 (como fertilizantes/tema2) */
+  .wg-sub{ font-size:1.25rem; font-weight:700; }
+  .wg-sub strong{ font-weight:inherit; }
+</style>
+      <header class="ova-screen__head" data-reveal>
+        <div class="ova-screen__eyebrow">Tema {{NUM}}</div>
+        <h1 class="ova-screen__title">Elaboración y aplicación de abonos orgánicos</h1>
+      </header>
+
+      <!-- Situación de partida · el cuadro (tabla 1×1) del Word, con sus dos párrafos; rótulo dentro del
+           panel, sin los dos puntos -->
+      <div data-reveal style="margin-bottom:40px; padding:32px; background:linear-gradient(135deg, color-mix(in srgb, var(--c-acento) 10%, var(--bg-surface)) 0%, var(--bg-surface) 60%); border:1px solid color-mix(in srgb, var(--c-acento) 30%, var(--border-c)); border-radius:var(--r-lg); position:relative; overflow:hidden;">
+        <h3 style="font-family:var(--font-mono); font-size:.78rem; letter-spacing:.18em; text-transform:uppercase; color:var(--c-acento); margin:0 0 16px; display:flex; align-items:center; gap:10px;"><iconify-icon icon="mdi:comment-question-outline" style="font-size:1.1rem;"></iconify-icon> Situación de partida</h3>
+        <p style="margin:0; line-height:1.6;">En el Cauca, una familia agricultora transformó sus gastos en riqueza para la tierra. Cada temporada, gran parte de sus ingresos se iba en comprar fertilizantes comerciales. Sin embargo, al mirar de cerca su finca, descubrieron un tesoro olvidado: estiércol de corral, residuos de cocina, restos de cosecha que antes quemaban y la cascarilla de arroz del molino vecino. Con estos materiales, empezaron a fabricar su propio abono orgánico, reduciendo costos y devolviéndole la vida a su suelo.</p>
+        <p style="margin:16px 0 0; line-height:1.6;">Y tú, ¿qué materiales que hoy consideras “desechos” en tu finca podrían convertirse en el próximo alimento para tu suelo?</p>
+      </div>
+
+      <!-- Párrafos de entrada del tema (antes del 10.1), sin rótulo: texto corrido -->
+      <p data-reveal>La implementación de abonos orgánicos constituye una estrategia técnica, económica y ambientalmente viable para la agricultura colombiana. Gracias a su diversidad climática y abundancia de recursos, el país posee un potencial extraordinario para adoptar y desarrollar estas tecnologías. Su integración no solo optimiza la salud de los suelos y la calidad de las cosechas, sino que también consolida la sostenibilidad y rentabilidad de las fincas.</p>
+      <p data-reveal>Para ampliar la información, lo invitamos a ver el siguiente video.</p>
+
+      <!-- Video 3 (el DI: «(Vincular video 3 …)»): enlace de YouTube del Word, donde el Word lo vincula -->
+      <div class="ova-video" data-reveal style="margin:24px 0 0;">
+        <div class="ova-video__frame" style="position:relative; padding-top:56.25%; border-radius:var(--r-lg); overflow:hidden; background:#000;">
+          <iframe src="https://www.youtube.com/embed/aHd6gJfPnPA" title="Video 3 · Abonos orgánicos: del residuo al abono de la finca" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="position:absolute; inset:0; width:100%; height:100%;"></iframe>
+        </div>
+      </div>
+
+      <!-- ════ Sección {{NUM}}.1 · tema10-1 ════ -->
+      <section class="ova-seccion" id="tema10-1" data-reveal>
+        <h2 class="ova-seccion__titulo">Tipología de los abonos orgánicos</h2>
+      </section>
+
+      <!-- El DI: "Comparativo" · tabla 2×2 (cabecera y una celda por columna). Las cabeceras NO van en
+           negrilla en el Word: sin <strong>. Cada celda es un solo párrafo del Word: no se parte en lista -->
+      <div class="ova-vs" data-reveal>
+        <div class="ova-vs__card">
+          <h3>Según el proceso de transformación</h3>
+          <p>Abonos por descomposición aeróbica controlada, como el compost, elaborados en presencia de oxígeno mediante volteos periódicos. Abonos por fermentación, como el bocashi, que combinan fases anaeróbicas y aeróbicas y generan calor. Abonos por digestión de organismos, como el lombricompuesto, resultado del paso de la materia orgánica por el aparato digestivo de las lombrices. Abonos por fermentación anaeróbica líquida, como los bioles.</p>
+        </div>
+        <div class="ova-vs__divider">VS</div>
+        <div class="ova-vs__card ova-vs__card--alt">
+          <h3>Según el estado físico</h3>
+          <p>Abonos sólidos, aplicados directamente al suelo en pre-siembra o como acolchado alrededor de la planta, de liberación lenta y efecto prolongado sobre la estructura del suelo. Abonos líquidos, aplicados por fertirriego o de forma foliar, de absorción rápida, útiles para corregir deficiencias puntuales durante el ciclo del cultivo y para aportar microorganismos benéficos.</p>
+        </div>
+      </div>
+
+      <!-- ════ Sección {{NUM}}.2 · tema10-2 ════ -->
+      <section class="ova-seccion" id="tema10-2" data-reveal>
+        <h2 class="ova-seccion__titulo">Compost: preparación por el método de pila</h2>
+      </section>
+
+      <!-- El DI: "Stepper" · seis pasos. El título de cada paso va literal con su «Paso N.» en negrilla
+           (así lo trae el Word); el número del círculo lo pinta el componente. Sin ova-step__tag -->
+      <div class="ova-stepper" data-reveal style="margin-top:0px;">
+        <div class="ova-step">
+          <div class="ova-step__num"><span>01</span></div>
+          <div class="ova-step__card"><h3><strong>Paso 1. Seleccionar y adecuar el espacio</strong></h3><p>Elige un terreno plano y bien drenado, protegido de la radiación directa y de las lluvias intensas. Asegúrate de tener un acceso cercano a una fuente de agua y a la zona de acopio de tus materiales.</p></div>
+        </div>
+        <div class="ova-step">
+          <div class="ova-step__num"><span>02</span></div>
+          <div class="ova-step__card"><h3><strong>Paso 2. Acopiar y procesar los insumos</strong></h3><p>Reúne materiales secos o marrones (ricos en carbono, como hojas secas o paja) y materiales frescos o verdes (ricos en nitrógeno, como restos de cocina o estiércol). Tritura o pica todo el material en trozos pequeños para acelerar drásticamente su descomposición. Si usas estiércol, procura que esté compostado o bien curado: el fresco puede portar patógenos como E. coli y Salmonella.</p></div>
+        </div>
+        <div class="ova-step">
+          <div class="ova-step__num"><span>03</span></div>
+          <div class="ova-step__card"><h3><strong>Paso 3. Construir la pila en capas</strong></h3><p>Arma la estructura alternando estratos de 15 a 20 centímetros. Inicia siempre con una base de material grueso (ramas o restos de poda) para garantizar una óptima circulación del aire, e hidrata ligeramente cada capa al momento de colocarla.</p></div>
+        </div>
+        <div class="ova-step">
+          <div class="ova-step__num"><span>04</span></div>
+          <div class="ova-step__card"><h3><strong>Paso 4. Calibrar la humedad óptima</strong></h3><p>Aplica la "prueba del puño" para asegurar el riego correcto: toma una porción de la mezcla y apriétala firmemente. La mano debe quedar húmeda, pero el material no debe gotear ni escurrir agua.</p></div>
+        </div>
+        <div class="ova-step">
+          <div class="ova-step__num"><span>05</span></div>
+          <div class="ova-step__card"><h3><strong>Paso 5. Realizar volteos periódicos</strong></h3><p>Remueve y voltea toda la pila cada 7 o 10 días. Este proceso es vital para reoxigenar el interior, uniformar la degradación de los materiales y regular los picos excesivos de temperatura. Durante la fase caliente, la pila debe superar 55 °C por al menos tres días para eliminar patógenos; mide la temperatura con un termómetro de varilla.</p></div>
+        </div>
+        <div class="ova-step">
+          <div class="ova-step__num"><span>06</span></div>
+          <div class="ova-step__card"><h3><strong>Paso 6. Evaluar la madurez del compost</strong></h3><p>El abono estará listo cuando su temperatura se estabilice con la del ambiente. Sabrás que llegó a su punto final porque lucirá oscuro, con una textura homogénea, libre de malos olores y con un agradable aroma a tierra húmeda.</p></div>
+        </div>
+      </div>
+
+      <!-- El DI: "Buena práctica" · remate del subtema -->
+      <div class="ova-callout ova-callout--success" data-reveal style="margin-top:32px;">
+        <div class="ova-callout__ico"><iconify-icon icon="mdi:check-circle-outline"></iconify-icon></div>
+        <div><span class="ova-callout__tag">Buena práctica</span><p style="margin:8px 0 0;">El compost maduro debe incorporarse al suelo entre 2 y 3 semanas antes de la siembra, con una dosis recomendada de 1 a 3 kg/m² (10 a 30 t/ha). La dosis final depende del análisis de suelo y del cultivo. En cultivos ya establecidos, se debe aplicar como acolchado (mulch) alrededor de la base de las plantas, evitando el contacto directo con el tallo para prevenir pudriciones. No apliques estiércol sin compostar en hortalizas que se comen crudas; respeta un intervalo antes de la cosecha.</p></div>
+      </div>
+
+      <!-- ════ Sección {{NUM}}.3 · tema10-3 ════ -->
+      <section class="ova-seccion" id="tema10-3" data-reveal>
+        <h2 class="ova-seccion__titulo">Bocashi: fermentación rápida y eficiente</h2>
+      </section>
+
+      <p data-reveal>El término bocashi proviene del japonés y significa “materia orgánica fermentada”. Se trata de un abono orgánico de rápida elaboración, cuyo proceso toma entre 14 y 21 días, que se obtiene mediante una fermentación combinada (anaeróbica y aeróbica) que genera un incremento controlado de temperatura.</p>
+
+      <!-- Tabla 8 del Word: rótulo en negrilla y título literal (en cursiva en el Word); la nota del Word
+           va literal debajo. Ninguna celda trae negrilla en el Word -->
+      <p data-reveal style="margin-top:32px; margin-bottom:12px;"><strong>Tabla 8</strong><br><em>Cómo se hace el bocashi</em></p>
+      <div class="ova-tabla" data-reveal style="margin-top:0; overflow-x:auto;"><table><thead><tr><th>Material y cantidad orientativa (para 1 tonelada)</th><th>Función en la mezcla</th></tr></thead><tbody>
+        <tr><td>Estiércol seco (bovino, equino o gallinaza): aprox. 400 kg.</td><td>Aporta nitrógeno, microorganismos y base nutricional del abono.</td></tr>
+        <tr><td>Cascarilla de arroz o material fibroso: aprox. 200 kg.</td><td>Mejora la aireación, el drenaje y aporta silicio.</td></tr>
+        <tr><td>Tierra de la finca o suelo de bosque: aprox. 200 kg.</td><td>Inocula microorganismos nativos adaptados al territorio.</td></tr>
+        <tr><td>Salvado de arroz o afrecho: aprox. 100 kg.</td><td>Fuente de energía que activa y acelera la fermentación.</td></tr>
+        <tr><td>Carbón vegetal molido: aprox. 50 kg.</td><td>Retiene nutrientes, mejora la estructura y alberga microorganismos.</td></tr>
+        <tr><td>Melaza diluida en agua: aprox. 10 litros.</td><td>Aporta azúcares que alimentan la población microbiana.</td></tr>
+        <tr><td>Levadura o microorganismos de montaña: aprox. 0,5 kg.</td><td>Inóculo que arranca y dirige el proceso de fermentación.</td></tr>
+        <tr><td>Cal agrícola o ceniza (opcional): aprox. 20 kg.</td><td>Regula la acidez durante el proceso.</td></tr>
+      </tbody></table></div>
+      <p data-reveal style="margin-top:12px;">Las cantidades son orientativas y se ajustan a los materiales de tu finca; consulta a Restrepo (2016) para afinarlas. La melaza y la levadura se disuelven en agua hasta alcanzar el punto de puño.</p>
+
+      <!-- Párrafo en negrilla del Word: subtítulo de cuerpo que anuncia el stepper -->
+      <h3 class="wg-sub" style="margin:40px 0 16px;" data-reveal><strong>Guía paso a paso para la elaboración de abono orgánico fermentado</strong></h3>
+
+      <!-- El DI: "Stepper" · seis pasos, con su «Paso N.» literal. Sin ova-step__tag -->
+      <div class="ova-stepper" data-reveal style="margin-top:0px;">
+        <div class="ova-step">
+          <div class="ova-step__num"><span>01</span></div>
+          <div class="ova-step__card"><h3><strong>Paso 1. Mezclado en seco</strong></h3><p>Organiza los materiales sólidos en capas sucesivas sobre una superficie firme y limpia. Revuélvelos de forma enérgica hasta obtener una combinación completamente homogénea antes de incorporar cualquier elemento líquido.</p></div>
+        </div>
+        <div class="ova-step">
+          <div class="ova-step__num"><span>02</span></div>
+          <div class="ova-step__card"><h3><strong>Paso 2. Incorporación de la solución activadora</strong></h3><p>Disuelve perfectamente la melaza y el inóculo (levadura) en el agua. Vierte esta solución uniformemente sobre los materiales secos mientras realizas un volteo constante, para asegurar una distribución homogénea.</p></div>
+        </div>
+        <div class="ova-step">
+          <div class="ova-step__num"><span>03</span></div>
+          <div class="ova-step__card"><h3><strong>Paso 3. Regulación de la humedad (prueba del puño)</strong></h3><p>Verifica que la mezcla alcance el punto óptimo de humedad mediante la “prueba del puño”. Al exprimir una porción de la mezcla con la mano, esta debe quedar compacta y húmeda, pero sin gotear. Evita los excesos de agua, dado que causan pudrición en lugar de una fermentación adecuada.</p></div>
+        </div>
+        <div class="ova-step">
+          <div class="ova-step__num"><span>04</span></div>
+          <div class="ova-step__card"><h3><strong>Paso 4. Conformación y cobertura de la pila</strong></h3><p>Estructura la mezcla en una pila con una altura máxima de 50 a 60 centímetros. Cubre la superficie con costales de fibra o plástico para retener el calor, asegurándote de no sellarla herméticamente, para permitir el intercambio de gases.</p></div>
+        </div>
+        <div class="ova-step">
+          <div class="ova-step__num"><span>05</span></div>
+          <div class="ova-step__card"><h3><strong>Paso 5. Oxigenación y control térmico</strong></h3><p>Realiza de uno a dos volteos diarios para airear el material. Este proceso es indispensable para regular la temperatura (la cual se mantiene entre 45 y 50 °C para proteger los microorganismos benéficos) y para evitar que el ecosistema se vuelva completamente anaeróbico. Si usas estiércol fresco, compóstalo antes o utiliza estiércol seco y bien curado, porque a estas temperaturas no se garantiza su higienización.</p></div>
+        </div>
+        <div class="ova-step">
+          <div class="ova-step__num"><span>06</span></div>
+          <div class="ova-step__card"><h3><strong>Paso 6. Maduración y estabilización</strong></h3><p>Alrededor del día 14, la temperatura comenzará a descender de forma natural. El abono estará maduro y listo para su aplicación cuando se estabilice a temperatura ambiente, adquiera un color grisáceo homogéneo y presente una textura suelta y de fácil manipulación.</p></div>
+        </div>
+      </div>
+
+      <!-- El DI: "Importante" -->
+      <div class="ova-callout" data-reveal style="margin-top:32px;">
+        <div class="ova-callout__ico"><iconify-icon icon="mdi:information-outline"></iconify-icon></div>
+        <div><span class="ova-callout__tag">Importante</span><p style="margin:8px 0 0;">El bocashi es un abono orgánico térmico y de alta concentración nutricional, por lo que se debe evitar su contacto directo con las raíces para prevenir quemaduras en los cultivos. Su aplicación principal se realiza en la etapa de pre-siembra, incorporándolo al suelo con una o dos semanas de anticipación. Se recomiendan dosis que oscilan entre las 1 y 4 toneladas por hectárea, dependiendo de las necesidades del terreno. La dosis final depende del análisis de suelo y del cultivo.</p></div>
+      </div>
+
+      <!-- ════ Sección {{NUM}}.4 · tema10-4 ════ -->
+      <section class="ova-seccion" id="tema10-4" data-reveal>
+        <h2 class="ova-seccion__titulo">Lombricompuesto o humus de lombriz</h2>
+      </section>
+
+      <!-- «Eisenia fetida» va en cursiva en el Word -->
+      <p data-reveal>Es el producto resultante de la digestión de materiales orgánicos por parte de lombrices detritívoras, principalmente la <em>Eisenia fetida</em> o lombriz roja californiana. Es uno de los abonos orgánicos más estables, con alta carga microbiana y sustancias húmicas que estimulan el crecimiento. El sustrato ideal es el estiércol bovino o equino semicurtido, acompañado de residuos vegetales, previamente compostados.</p>
+      <p data-reveal>El éxito del lombricultivo depende de tres factores: la especie de lombriz, la calidad del sustrato de alimentación, que debe estar precompostado para evitar que se caliente y mate las lombrices, y el manejo del lecho, es decir, la humedad, el pH neutro y la protección contra depredadores como hormigas y pájaros.</p>
+
+      <!-- Figura 15 del diseñador (Imagen 15, image15 del Word): donde el Word la incrusta. Vertical:
+           limitada a 720 px -->
+      <figure class="ova-figura ova-figura--plana wg-figura-vertical" data-reveal>
+        <img src="assets/img/curso/figura-15-humus-dosis.webp" alt="El humus es una enmienda orgánica estable y de liberación gradual, caracterizada por su baja fitotoxicidad y nulo riesgo de quemaduras. Su versatilidad permite aplicarlo de forma directa o integrado en sustratos para semilleros, trasplantes y jardinería. Dosificación recomendada: Cultivos extensivos: 2 a 5 toneladas por hectárea. Almácigos y semilleros: 10 % a 20 % del volumen total de la mezcla. Trasplantes: Un puñado directamente en el hoyo de plantación. Un montón de humus de lombriz junto a bandejas de plántulas, con lombrices y un puñado de humus en la mano." />
+      </figure>
+
+      <!-- ════ Sección {{NUM}}.5 · tema10-5 ════ -->
+      <section class="ova-seccion" id="tema10-5" data-reveal>
+        <h2 class="ova-seccion__titulo">Lombricompuesto líquido o lixiviado</h2>
+      </section>
+
+      <p data-reveal>El lixiviado de lombriz es el líquido excedente que drena de los lechos de lombricultura debido a un exceso de riego. A diferencia de un fermentado, este líquido es un extracto directo que debe recolectarse exclusivamente de lechos sanos. Para conservar sus propiedades, se debe almacenar en recipientes oscuros y debidamente ventilados.</p>
+
+      <!-- El DI: "Importante" -->
+      <div class="ova-callout" data-reveal style="margin-top:24px;">
+        <div class="ova-callout__ico"><iconify-icon icon="mdi:information-outline"></iconify-icon></div>
+        <div><span class="ova-callout__tag">Importante</span><p style="margin:8px 0 0;">Debido a que su calidad nutricional y microbiológica es variable, este producto puede contener fitotoxinas si el lecho se manejó de forma deficiente en condiciones anaeróbicas. Por lo tanto, es imprescindible realizar un ensayo previo en un grupo reducido de plantas antes de su aplicación masiva. Para su uso, se recomienda diluirlo en agua en una proporción de 1:3 o 1:5, aplicándolo directamente al suelo o de manera foliar como una fuente inmediata de nutrientes y compuestos bioactivos.</p></div>
+      </div>
+
+      <!-- ════ Sección {{NUM}}.6 · tema10-6 ════ -->
+      <section class="ova-seccion" id="tema10-6" data-reveal>
+        <h2 class="ova-seccion__titulo">Abonos líquidos: bioles y biofertilizantes</h2>
+      </section>
+
+      <p data-reveal>El biol es un biofertilizante líquido logrado mediante la fermentación anaeróbica de estiércol fresco y restos orgánicos disueltos en agua. Al enriquecerse con fuentes energéticas como melaza, activadores biológicos como la leche y minerales esenciales, se convierte en un potente estimulante. Su uso aporta nutrientes de absorción inmediata y una alta carga de microorganismos benéficos que protegen y potencian el cultivo.</p>
+
+      <!-- Párrafo en negrilla del Word: subtítulo de cuerpo que anuncia el stepper -->
+      <h3 class="wg-sub" style="margin:40px 0 16px;" data-reveal><strong>Guía paso a paso para la elaboración y aplicación del biol</strong></h3>
+
+      <!-- El DI: "Stepper" · seis pasos, con su «Paso N.» literal. Sin ova-step__tag.
+           Paso 6: el Word trae, tras la frase que anuncia, dos párrafos de dilución (sin viñeta ni
+           negrilla) y «Precaución» en negrilla con su párrafo, todo pegado al paso y sin rótulo rojo:
+           sale a un recuadro tras el stepper (arquitecto 2026-12-20) -->
+      <div class="ova-stepper" data-reveal style="margin-top:0px;">
+        <div class="ova-step">
+          <div class="ova-step__num"><span>01</span></div>
+          <div class="ova-step__card"><h3><strong>Paso 1. Preparación del biodigestor</strong></h3><p>Selecciona un contenedor plástico con tapa de sellado hermético. Instala un sistema de escape acoplando una manguera o válvula en la tapa y sumerge el extremo exterior en una botella con agua. Esto garantizará la salida de los gases de fermentación e impedirá por completo el ingreso de oxígeno.</p></div>
+        </div>
+        <div class="ova-step">
+          <div class="ova-step__num"><span>02</span></div>
+          <div class="ova-step__card"><h3><strong>Paso 2. Carga de la materia prima</strong></h3><p>Deposita estiércol fresco hasta cubrir un tercio de la capacidad total del recipiente. El estiércol fresco puede portar patógenos (E. coli, Salmonella); manéjalo con guantes. Completa el volumen con agua limpia y libre de cloro, asegurándote de dejar un espacio libre en la parte superior (aproximadamente el 15 % o 20 % del contenedor) para la acumulación segura de los gases.</p></div>
+        </div>
+        <div class="ova-step">
+          <div class="ova-step__num"><span>03</span></div>
+          <div class="ova-step__card"><h3><strong>Paso 3. Enriquecimiento e inoculación</strong></h3><p>Incorpora a la mezcla la melaza, fuente de energía, la leche o suero, inóculo de bacterias lácticas, y los minerales específicos elegidos para corregir las deficiencias nutricionales de su suelo. Revuelve enérgicamente hasta obtener una mezcla completamente homogénea.</p></div>
+        </div>
+        <div class="ova-step">
+          <div class="ova-step__num"><span>04</span></div>
+          <div class="ova-step__card"><h3><strong>Paso 4. Sellado hermético y maduración</strong></h3><p>Cierra el contenedor firmemente para iniciar la fase anaeróbica. Ubica el sistema en un lugar fresco, protegido de la radiación solar directa. El proceso de fermentación tomará entre 30 y 60 días, dependiendo de la temperatura ambiente. Se recomienda realizar una agitación suave de forma semanal.</p></div>
+        </div>
+        <div class="ova-step">
+          <div class="ova-step__num"><span>05</span></div>
+          <div class="ova-step__card"><h3><strong>Paso 5. Control de calidad y filtrado</strong></h3><p>El biol habrá completado su maduración cuando se detenga el burbujeo en la trampa de agua. El producto final debe lucir un color ámbar translúcido y despedir un olor a fermento agradable, similar a la chicha o melaza; rechaza el lote si presenta un olor pútrido o a descomposición. Filtra cuidadosamente el líquido, para remover los sedimentos sólidos antes de envasar.</p></div>
+        </div>
+        <div class="ova-step">
+          <div class="ova-step__num"><span>06</span></div>
+          <div class="ova-step__card"><h3><strong>Paso 6. Dosificación y aplicación</strong></h3><p>Para su uso en campo, el biofertilizante se debe emplear bajo los siguientes criterios de dilución:</p><p style="margin:12px 0 0;">Aplicación al suelo (fertirriego). Diluye al 10 % (1 parte de biol por 9 partes de agua).</p><p style="margin:8px 0 0;">Aplicación foliar. Diluye al 5 % (1 parte de biol por 19 partes de agua). No apliques biol al follaje de hortalizas que se comen crudas; respeta un intervalo antes de la cosecha.</p></div>
+        </div>
+      </div>
+
+      <!-- «Precaución» (negrilla del Word, sin rótulo rojo, tras el paso 6). DISEÑO: sale del paso 6 a un recuadro
+           de cierre, en su lugar y literal (revisión del diagramador; arquitecto 2026-12-20) -->
+      <div class="ova-callout ova-callout--danger" data-reveal style="margin-top:32px;">
+        <div class="ova-callout__ico"><iconify-icon icon="mdi:alert-outline"></iconify-icon></div>
+        <div><span class="ova-callout__tag"><strong>Precaución</strong></span><p style="margin:8px 0 0;">La fermentación produce gases inflamables y tóxicos. Ubica la caneca en un lugar ventilado, lejos de fogones y viviendas, no fumes cerca y abre la tapa sin acercar la cara. Usa guantes y gafas al manipular estiércol.</p></div>
+      </div>

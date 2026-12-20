@@ -1,0 +1,73 @@
+<style>
+  /* DISEÑO (como en motocicletas/tema1): en teléfono la Tabla 3 no cabe con el relleno del motor;
+     menos relleno y la primera columna con guion visual. El texto no cambia */
+  @media (max-width: 600px){
+    /* DISEÑO (revisión del diagramador 2026-12-20): relleno corto y guion en todas las celdas, para que la tabla quepa a 390 px */
+    .ova-tabla th, .ova-tabla td{ padding:12px 10px; hyphens:auto; }
+  }
+  /* DISEÑO: la Figura 5 es vertical (1122×1402); en escritorio se limita a 720 px de ancho, centrada */
+  .wg-figura-vertical img{ max-width:min(720px, 100%); margin-inline:auto; display:block; }
+</style>
+      <header class="ova-screen__head" data-reveal>
+        <div class="ova-screen__eyebrow">Tema {{NUM}}</div>
+        <h1 class="ova-screen__title">Principios de la agroecología y clasificación de los recursos naturales</h1>
+      </header>
+
+      <!-- El tema no trae «Situación de partida» en el Word: abre con sus tres párrafos y la Figura 5 -->
+      <p data-reveal>Para comprender la agroecología es necesario remontarse al conocimiento fundamental: la agricultura, entendida como el conjunto de saberes y prácticas que se desarrollan cotidianamente en las unidades productivas. La agroecología integra además conceptos relacionados con la ecología, la producción sustentable y la interacción del ser humano con su entorno, con el propósito de producir de manera eficiente y responsable, preservando los saberes tradicionales, las artes y las técnicas agrícolas que permiten obtener alimentos seguros sin deteriorar los ecosistemas naturales.</p>
+      <p data-reveal>El término surgió en la década de 1930 y evolucionó hasta consolidarse como disciplina científica, adquiriendo mayor relevancia cuando los movimientos ambientalistas comenzaron a cuestionar la agricultura industrial y sus efectos negativos sobre el ambiente. Fue en la década de 1990 cuando la agroecología alcanzó un reconocimiento más amplio como práctica alternativa y sostenible (Wezel et al., 2009).</p>
+      <p data-reveal>La agroecología se concibe como una línea productiva interdisciplinaria orientada a:</p>
+
+      <!-- Figura 5 del diseñador (Imagen 5): donde el Word la incrusta. Vertical: limitada a 720 px -->
+      <figure class="ova-figura ova-figura--plana wg-figura-vertical" data-reveal>
+        <img src="assets/img/curso/figura-05-linea-productiva-agroecologia.webp" alt="Diversificación de cultivos: la agroecología promueve la rotación y asociación de cultivos para romper ciclos de plagas y enfermedades, mejorar la fertilidad del suelo y obtener una producción más estable durante el año. Sistemas sostenibles: integran árboles, cultivos y animales en un mismo sistema para reciclar nutrientes, proteger el suelo, aumentar la biodiversidad y hacer un uso más eficiente del agua y los recursos. Cultivos intercalados: la asociación de maíz con leguminosas (como fríjol) promueve interacciones benéficas: las leguminosas fijan nitrógeno en el suelo mediante nódulos en sus raíces y las especies aprovechan distintas capas del suelo, lo que mejora la fertilidad y el rendimiento. Alternativas biológicas: el uso de abonos orgánicos, biofertilizantes y controladores biológicos (como hongos y depredadores naturales) ayuda a reemplazar o reducir el uso de pesticidas y herbicidas de síntesis química, manteniendo la salud del suelo, la biodiversidad y la calidad de los alimentos. Cuatro paneles con fotografías de surcos de maíz, lechuga y fríjol, un sistema con árboles, ganado y gallinas, raíces con nódulos y manos con compost." />
+      </figure>
+
+      <!-- ════ Sección {{NUM}}.1 · tema4-1 ════ -->
+      <section class="ova-seccion" id="tema4-1" data-reveal>
+        <h2 class="ova-seccion__titulo">Impactos de la agroecología</h2>
+      </section>
+
+      <!-- El DI: "Acordeón" · cuatro ítems: título en negrilla del Word y su párrafo. El subtema abre directo
+           con el acordeón (el Word no trae frase que lo anuncie) -->
+      <div class="ova-acordeon" data-reveal>
+        <div class="ova-acordeon__item is-open">
+          <button class="ova-acordeon__head"><span><span class="num">01</span> <strong>Impacto ambiental</strong></span><iconify-icon class="ova-acordeon__chev" icon="mdi:chevron-down"></iconify-icon></button>
+          <div class="ova-acordeon__body"><div class="ova-acordeon__body-inner">Recupera la fertilidad natural del suelo mediante materia orgánica y actividad biológica, protege las fuentes hídricas al eliminar o reducir los vertimientos de agroquímicos, aumenta la biodiversidad de plantas, animales y microorganismos, y mejora la capacidad del sistema para capturar carbono y resistir eventos climáticos extremos.</div></div>
+        </div>
+        <div class="ova-acordeon__item">
+          <button class="ova-acordeon__head"><span><span class="num">02</span> <strong>Impacto económico</strong></span><iconify-icon class="ova-acordeon__chev" icon="mdi:chevron-down"></iconify-icon></button>
+          <div class="ova-acordeon__body"><div class="ova-acordeon__body-inner">Reduce de forma sostenida los costos de producción al sustituir insumos comprados por insumos elaborados en la finca, disminuye el endeudamiento con casas comerciales, estabiliza los ingresos gracias a la diversificación y abre el acceso a mercados que pagan un sobreprecio por producto limpio y certificado.</div></div>
+        </div>
+        <div class="ova-acordeon__item">
+          <button class="ova-acordeon__head"><span><span class="num">03</span> <strong>Impacto social</strong></span><iconify-icon class="ova-acordeon__chev" icon="mdi:chevron-down"></iconify-icon></button>
+          <div class="ova-acordeon__body"><div class="ova-acordeon__body-inner">Revaloriza el saber campesino y ancestral, fortalece las redes de intercambio y las organizaciones comunitarias, mejora la seguridad alimentaria de la familia productora y reduce la exposición de los trabajadores rurales y sus familias a sustancias tóxicas.</div></div>
+        </div>
+        <div class="ova-acordeon__item">
+          <button class="ova-acordeon__head"><span><span class="num">04</span> <strong>Productividad en agroecología</strong></span><iconify-icon class="ova-acordeon__chev" icon="mdi:chevron-down"></iconify-icon></button>
+          <div class="ova-acordeon__body"><div class="ova-acordeon__body-inner">La productividad no se mide solo por el rendimiento de un cultivo por hectárea, sino por la producción total del sistema a lo largo del año, por la estabilidad de esa producción frente a los choques climáticos y de mercado, y por la proporción de esa producción que se logra sin compra externa de insumos.</div></div>
+        </div>
+      </div>
+
+      <!-- «Para reflexionar» (rótulo del Word): los dos párrafos que el Word trae bajo el rótulo, dentro -->
+      <div class="ova-callout" data-reveal style="margin-top:32px;">
+        <div class="ova-callout__ico"><iconify-icon icon="mdi:thought-bubble-outline"></iconify-icon></div>
+        <div><span class="ova-callout__tag">Para reflexionar</span><p style="margin:8px 0 0;">La agroecología no implica un retorno al pasado ni el rechazo a la tecnología; su verdadero propósito es sustituir los insumos comerciales por procesos ecológicos estratégicamente gestionados.</p><p style="margin:12px 0 0;"><strong>Si observas a tu alrededor:</strong> ¿cuál de los insumos que adquieres externamente hoy podría ser reemplazado por un ciclo natural que ya opera en tu propia finca?</p></div>
+      </div>
+
+      <!-- ════ Sección {{NUM}}.2 · tema4-2 ════ -->
+      <section class="ova-seccion" id="tema4-2" data-reveal>
+        <h2 class="ova-seccion__titulo">Clasificación de los recursos naturales</h2>
+      </section>
+
+      <p data-reveal>Los recursos naturales son todos aquellos elementos que provee la naturaleza y que el ser humano utiliza para satisfacer sus necesidades básicas, desarrollar sus actividades productivas y garantizar su supervivencia y bienestar. Son fundamentales para la vida, el trabajo y el progreso de las comunidades, siempre que se gestionen de manera responsable y sostenible.</p>
+
+      <!-- Tabla 3 del Word: rótulo en negrilla y título literal. El Word no trae fuente debajo ni negrilla
+           en las celdas -->
+      <p data-reveal style="margin-top:32px; margin-bottom:12px;"><strong>Tabla 3</strong><br><em>Clasificación de los recursos naturales</em></p>
+      <div class="ova-tabla" data-reveal style="margin-top:0; overflow-x:auto;"><table><thead><tr><th>Clasificación</th><th>Definición</th><th>Ejemplos en la unidad productiva</th></tr></thead><tbody>
+        <tr><td>Recursos biológicos</td><td>Provienen de los seres vivos: plantas, animales y microorganismos.</td><td>Semillas, forrajes, madera, fauna benéfica, microorganismos del suelo, lombrices.</td></tr>
+        <tr><td>Recursos no biológicos</td><td>No se originan de organismos vivos.</td><td>Suelo mineral, agua, aire, luz solar, rocas y minerales.</td></tr>
+        <tr><td>Recursos renovables</td><td>Se regeneran o recuperan de forma natural si se utilizan responsablemente.</td><td>Agua de lluvia y de nacederos, biomasa vegetal, energía solar y eólica, bosques manejados.</td></tr>
+        <tr><td>Recursos no renovables</td><td>No se regeneran en periodos cortos; su uso debe ser consciente y racional.</td><td>Combustibles fósiles usados en maquinaria, materiales minerales de fertilizantes de síntesis.</td></tr>
+      </tbody></table></div>

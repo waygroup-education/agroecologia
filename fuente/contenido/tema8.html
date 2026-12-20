@@ -1,0 +1,104 @@
+<style>
+  /* DISEÑO: subtítulo interno (línea suelta en negrilla del Word), como en fertilizantes: un escalón
+     por debajo del título de la sección. El texto no cambia */
+  .wg-sub { font-size: 1.25rem; font-weight: 700; }
+  .wg-sub strong { font-weight: inherit; }
+  /* DISEÑO: en teléfono la Tabla 5 no cabe con el relleno del motor; menos relleno y la primera
+     columna con guion visual (mismo caso que motocicletas/tema1). El texto no cambia */
+  @media (max-width: 600px){
+    /* DISEÑO (revisión del diagramador 2026-12-20): relleno corto y guion en todas las celdas, para que la tabla quepa a 390 px */
+    .ova-tabla th, .ova-tabla td{ padding:12px 10px; hyphens:auto; }
+  }
+</style>
+      <header class="ova-screen__head" data-reveal>
+        <div class="ova-screen__eyebrow">Tema {{NUM}}</div>
+        <h1 class="ova-screen__title">Composición, características y tipos de suelo</h1>
+      </header>
+
+      <!-- Situación de partida · el cuadro (tabla 1×1) del Word bajo «Situación de partida:» (aquí en rojo
+           en el Word; se trata igual que en los demás temas), con sus dos párrafos. El «usted» es del Word -->
+      <div data-reveal style="margin-bottom:40px; padding:32px; background:linear-gradient(135deg, color-mix(in srgb, var(--c-acento) 10%, var(--bg-surface)) 0%, var(--bg-surface) 60%); border:1px solid color-mix(in srgb, var(--c-acento) 30%, var(--border-c)); border-radius:var(--r-lg); position:relative; overflow:hidden;">
+        <h3 style="font-family:var(--font-mono); font-size:.78rem; letter-spacing:.18em; text-transform:uppercase; color:var(--c-acento); margin:0 0 16px; display:flex; align-items:center; gap:10px;"><iconify-icon icon="mdi:comment-question-outline" style="font-size:1.1rem;"></iconify-icon> Situación de partida</h3>
+        <p style="margin:0; line-height:1.6;">Dos productores siembran el mismo cultivo, en la misma vereda y durante el mismo mes. Sin embargo, los resultados son drásticamente opuestos: uno logra una cosecha abundante y sana, mientras que el otro observa con frustración cómo el agua se encharca en su lote tras cada lluvia y sus plantas comienzan a amarillear. La diferencia clave no radica en la calidad de la semilla ni en las condiciones climáticas; el verdadero factor determinante está bajo sus pies.</p>
+        <p style="margin:16px 0 0; line-height:1.6;"><strong>Esto nos lleva a una pregunta fundamental:</strong> ¿qué tanto conoce realmente el suelo que sostiene su producción, su textura, su profundidad y su capacidad para retener agua?</p>
+      </div>
+
+      <!-- El DI: "Modal" · botón con el título literal; en la ventana van solo sus dos párrafos. El Word no
+           cierra el modal: «El perfil del suelo y sus horizontes» y la Figura 12 van en la página -->
+      <div data-reveal style="text-align:center; margin-top:16px;"><button class="ova-btn ova-btn--outline" data-ova-modal-open="modal-que-es-el-suelo"><iconify-icon icon="mdi:help-circle-outline"></iconify-icon> ¿Qué es el suelo?</button></div>
+      <div class="ova-modal" id="modal-que-es-el-suelo"><div class="ova-modal__dialog">
+        <div class="ova-modal__head"><h3><strong>¿Qué es el suelo?</strong></h3><button class="ova-modal__close" data-ova-modal-close><iconify-icon icon="mdi:close"></iconify-icon></button></div>
+        <div class="ova-modal__body">
+          <p>El suelo es la fina capa superficial de la Tierra que actúa como un sistema vivo y dinámico. Está compuesto por una interacción constante entre materia orgánica e inorgánica, donde una inmensa biodiversidad de organismos trabaja continuamente en la descomposición y transformación de nutrientes.</p>
+          <p>En esta matriz confluyen minerales, restos vegetales y animales, junto con una red de poros de distintos tamaños que facilitan la entrada de agua y aire. Mientras que el aire garantiza la oxigenación necesaria para las raíces, el agua se infiltra y se desplaza hacia las capas más profundas, regulando la hidratación del cultivo.</p>
+        </div>
+        <div class="ova-modal__foot"><button class="ova-btn ova-btn--outline" data-ova-modal-close>Cerrar</button></div>
+      </div></div>
+
+      <!-- Línea suelta en negrilla del Word: subtítulo de la figura que sigue -->
+      <h3 class="wg-sub" style="margin:40px 0 16px;" data-reveal><strong>El perfil del suelo y sus horizontes</strong></h3>
+
+      <!-- Figura 12 del diseñador (Imagen 12): donde el Word la incrusta -->
+      <figure class="ova-figura ova-figura--plana" data-reveal>
+        <img src="assets/img/curso/figura-12-perfil-del-suelo.webp" alt="Perfil del suelo. Horizontes: O, A, B, C y R. 1: el suelo no es homogéneo; se organiza en diferentes capas horizontales conocidas como horizontes. 2: al realizar un corte transversal en el terreno (un perfil del suelo), es posible identificar claramente estas divisiones a través de sus cambios de color y composición. 3: por lo general, la capa superior es la más oscura de todas, una característica que revela su alta concentración de materia orgánica y su fertilidad. Corte de un terreno con sus cinco capas, de la hojarasca de la superficie a la roca del fondo." />
+      </figure>
+
+      <!-- ════ Sección {{NUM}}.1 · tema8-1 ════ -->
+      <section class="ova-seccion" id="tema8-1" data-reveal>
+        <h2 class="ova-seccion__titulo">Composición del suelo</h2>
+      </section>
+
+      <p data-reveal>El suelo funciona como una compleja mezcla de elementos que interactúan de forma permanente para sostener la vida vegetal. Aunque cada terreno es único, su composición promedio ideal se distribuye de la siguiente manera:</p>
+
+      <!-- Tabla 5 del Word: rótulo en negrilla y título literal (en cursiva en el Word). El Word no trae
+           fuente bajo la tabla ni negrilla en las celdas -->
+      <p data-reveal style="margin-top:32px; margin-bottom:12px;"><strong>Tabla 5</strong><br><em>Composición del suelo</em></p>
+      <div class="ova-tabla" data-reveal style="margin-top:0; overflow-x:auto;"><table><thead><tr><th>Componente</th><th>Proporción</th><th>Función en el sistema</th></tr></thead><tbody>
+        <tr><td>Minerales</td><td>45 %</td><td>Provenientes de la desintegración de rocas. Las arcillas son partículas muy finas responsables de la retención de agua y nutrientes; el limo es intermedio entre arcilla y arena; la arena está compuesta por partículas gruesas que favorecen el drenaje.</td></tr>
+        <tr><td>Materia orgánica</td><td>5 %</td><td>Restos de plantas, hojas, ramas, animales y microorganismos en descomposición. Aporta nutrientes y mejora la estructura del suelo.</td></tr>
+        <tr><td>Agua</td><td>25 %</td><td>Proveniente de la lluvia, el riego o la infiltración subterránea. Es esencial para los procesos biológicos y la absorción de nutrientes.</td></tr>
+        <tr><td>Aire</td><td>25 %</td><td>Ocupa los poros del suelo, permitiendo la respiración de los organismos y de las raíces, evitando su asfixia.</td></tr>
+      </tbody></table></div>
+
+      <div class="ova-callout" data-reveal style="margin-top:32px;">
+        <div class="ova-callout__ico"><iconify-icon icon="mdi:head-question-outline"></iconify-icon></div>
+        <div><span class="ova-callout__tag">Dato curioso</span><p style="margin:8px 0 0;">La génesis del suelo está regulada por cinco factores fundamentales: la roca madre, el tiempo, el clima, la actividad biológica (flora y fauna) y la topografía del terreno. Debido a la interacción dinámica y versátil de estas variables, es común encontrar suelos con propiedades marcadamente diferentes, incluso en parcelas colindantes.</p></div>
+      </div>
+
+      <!-- ════ Sección {{NUM}}.2 · tema8-2 ════ -->
+      <section class="ova-seccion" id="tema8-2" data-reveal>
+        <h2 class="ova-seccion__titulo">Tipos de suelo según su textura</h2>
+      </section>
+
+      <!-- El DI: "Acordeón" · cuatro ítems, título en negrilla como en el Word. El subtema abre con el
+           acordeón: el Word no trae frase que lo anuncie -->
+      <div class="ova-acordeon" data-reveal>
+        <div class="ova-acordeon__item is-open">
+          <button class="ova-acordeon__head"><span><span class="num">01</span> <strong>Suelos arenosos</strong></span><iconify-icon class="ova-acordeon__chev" icon="mdi:chevron-down"></iconify-icon></button>
+          <div class="ova-acordeon__body"><div class="ova-acordeon__body-inner">En estos suelos predominan las arenas, con partículas de cuarzo que oscilan entre los 0,05 mm y los 2 mm de diámetro. Al tener una proporción de arena notablemente mayor en comparación con el limo y la arcilla, ofrecen un excelente drenaje, aunque su capacidad para retener agua y nutrientes es muy baja.</div></div>
+        </div>
+        <div class="ova-acordeon__item">
+          <button class="ova-acordeon__head"><span><span class="num">02</span> <strong>Suelos limosos</strong></span><iconify-icon class="ova-acordeon__chev" icon="mdi:chevron-down"></iconify-icon></button>
+          <div class="ova-acordeon__body"><div class="ova-acordeon__body-inner">El limo está constituido por partículas de textura intermedia, con diámetros de entre 0,002 mm y 0,05 mm. En estos suelos predomina el limo; retienen bien el agua, pero se compactan y forman costras con facilidad.</div></div>
+        </div>
+        <div class="ova-acordeon__item">
+          <button class="ova-acordeon__head"><span><span class="num">03</span> <strong>Suelos arcillosos</strong></span><iconify-icon class="ova-acordeon__chev" icon="mdi:chevron-down"></iconify-icon></button>
+          <div class="ova-acordeon__body"><div class="ova-acordeon__body-inner">Caracterizados por su textura fina, estos suelos presentan un porcentaje de arcilla de entre el 40 % y el 100 %, con partículas inferiores a los 2 micrómetros. Si bien tienen una alta capacidad de retención hídrica, su drenaje es deficiente, por lo que exigen un manejo agrícola cuidadoso para prevenir el encharcamiento y la compactación.</div></div>
+        </div>
+        <div class="ova-acordeon__item">
+          <button class="ova-acordeon__head"><span><span class="num">04</span> <strong>Suelos francos</strong></span><iconify-icon class="ova-acordeon__chev" icon="mdi:chevron-down"></iconify-icon></button>
+          <div class="ova-acordeon__body"><div class="ova-acordeon__body-inner">El suelo franco representa el equilibrio perfecto para la actividad agrícola, gracias a una combinación óptima de componentes: entre 23 % y 52 % de arena, entre 28 % y 50 % de limo y entre 7 % y 27 % de arcilla (clasificación USDA). Esta armonía física y química los convierte en terrenos altamente fértiles, versátiles e ideales para el desarrollo de la mayoría de los cultivos.</div></div>
+        </div>
+      </div>
+
+      <!-- «El suelo en la agricultura» (línea suelta en negrilla del Word) va en la página, tras el
+           acordeón: no es un quinto ítem (el contenido cambia de forma) -->
+      <h3 class="wg-sub" style="margin:40px 0 16px;" data-reveal><strong>El suelo en la agricultura</strong></h3>
+      <p data-reveal>El suelo es un recurso vital para el planeta debido a los complejos procesos biológicos y químicos que alberga. Su función más crítica es la producción de alimentos para el consumo humano y animal. Asimismo, desempeña un rol fundamental en la regulación climática, sirve de hábitat para una inmensa biodiversidad y es un actor clave tanto en los ciclos del agua como en el aprovechamiento eficiente de los nutrientes.</p>
+
+      <!-- «Buena práctica» (rótulo del Word): los cuatro párrafos que el Word trae seguidos bajo el rótulo.
+           DISEÑO: los tres resultados de la prueba, cada uno en su renglón, con su arranque en negrilla -->
+      <div class="ova-callout ova-callout--success" data-reveal style="margin-top:32px;">
+        <div class="ova-callout__ico"><iconify-icon icon="mdi:check-circle-outline"></iconify-icon></div>
+        <div><span class="ova-callout__tag">Buena práctica</span><p style="margin:8px 0 0;">Aprende a reconocer la textura de tu suelo con esta sencilla prueba casera: humedece un puñado de tierra y trata de moldear un rollo entre tus manos. El resultado te dirá qué tipo de suelo tienes:</p><p style="margin:12px 0 0;"><strong>Suelo arenoso.</strong> Si la tierra se desgrana y no logra mantener ninguna forma.</p><p style="margin:12px 0 0;"><strong>Suelo franco (equilibrado).</strong> Si consigues moldear el rollo, pero este se quiebra al intentar doblarlo.</p><p style="margin:12px 0 0;"><strong>Suelo arcilloso.</strong> Si logras formar un anillo completo y flexible sin que se rompa.</p></div>
+      </div>
